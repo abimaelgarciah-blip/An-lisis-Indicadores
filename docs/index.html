@@ -353,8 +353,8 @@ function cCalor(v){
 // Análisis del periodo/unidad activo
 function analisisActivo(){
   const p = document.getElementById('periodo').value;
-  if(p==='acumulado') return D.analisis;
-  return D.analisis_sem[p] || D.analisis;
+  const base = p==='acumulado' ? D.analisis : (D.analisis_sem[p] || D.analisis);
+  return base[UNIDAD] || base['General'];
 }
 
 function tablaActual(){
@@ -366,10 +366,6 @@ function filaUnidad(){
   const t = tablaActual();
   return t.find(r=>r.Unidad===UNIDAD) || t[0];
 }
-
-// Filtrar análisis por unidad (para incump_depto y tiempos el análisis ya
-// viene global; para usuarios se filtra aquí si tuviéramos datos por unidad)
-// En esta versión los análisis detallados son globales del periodo.
 
 // ── Init ─────────────────────────────────────────────────────────────────────
 function initControles(){

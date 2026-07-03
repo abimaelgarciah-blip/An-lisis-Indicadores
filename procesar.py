@@ -792,6 +792,17 @@ def _analisis_web(rows):
     }
 
 
+def _analisis_por_unidad(rows: list[dict]) -> dict:
+    """Calcula _analisis_web para 'General' (todas las sucursales) y para
+    cada sucursal individual, así las gráficas detalladas responden también
+    a la pestaña de unidad seleccionada, no solo al periodo."""
+    resultado = {"General": _analisis_web(rows)}
+    for cod, nombre in SUCURSALES.items():
+        sub = [r for r in rows if r["sucursal"] == nombre]
+        resultado[cod] = _analisis_web(sub)
+    return resultado
+
+
 def exportar_web(tabla_acum, tabla_por_semana, todas_las_filas,
                  semanas_presentes, fecha_min, fecha_max):
     """Genera docs/data.js con los datos para el dashboard web (GitHub Pages)."""
@@ -815,12 +826,12 @@ def exportar_web(tabla_acum, tabla_por_semana, todas_las_filas,
             rangos[str(sem)] = {"inicio": min(fechas).isoformat(),
                                 "fin": max(fechas).isoformat()}
 
-    # Análisis detallados acumulados y por semana
-    analisis_acum = _analisis_web(todas_las_filas)
+    # Análisis detallados acumulados y por semana, desglosados por unidad
+    analisis_acum = _analisis_por_unidad(todas_las_filas)
     analisis_sem  = {}
     for sem in semanas_presentes:
         sub = [r for r in todas_las_filas if r.get("semana") == sem]
-        analisis_sem[str(sem)] = _analisis_web(sub)
+        analisis_sem[str(sem)] = _analisis_por_unidad(sub)
 
     data = {
         "generado":        datetime.datetime.now().isoformat(),
