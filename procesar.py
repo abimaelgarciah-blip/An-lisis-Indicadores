@@ -148,7 +148,16 @@ def leer_sio(path: Path) -> dict:
     ws = wb.sheet_by_index(0)
     # Fila 3: nombres de usuario (cols 1 en adelante, hasta 'Total' o 'sio')
     usuarios_row = ws.row_values(3)
-    totales_row  = ws.row_values(21)
+    # La fila 'Total' no está siempre en el mismo índice (varía según
+    # cuántas categorías tenga el reporte esa semana); se busca por valor.
+    totales_row = None
+    for i in range(ws.nrows - 1, 3, -1):
+        fila = ws.row_values(i)
+        if fila and str(fila[0]).strip() == "Total":
+            totales_row = fila
+            break
+    if totales_row is None:
+        totales_row = []
     resultado = {}
     for i, usr in enumerate(usuarios_row):
         if not usr or usr in ("Total", "sio"):
@@ -198,6 +207,40 @@ def leer_todas_interpretaciones() -> dict:
 
 # ── Lectura de XLS ────────────────────────────────────────────────────────────
 
+# Nombres de columna (fila 8) usados para ubicar cada campo dinámicamente,
+# ya que el número/orden de columnas puede variar entre archivos semanales
+# (p.ej. Semana 26 agregó una columna 'Paciente' que recorrió todo lo demás).
+COLUMNAS_XLS = {
+    "estudio":         "Estudio",
+    "depto":           "Departamento",
+    "sucursal":        "Sucursal",
+    "ag":              "A—G (horas)",
+    "fecha_alta":      "Fecha Alta [G]",
+    "fecha_recibe":    "Fecha Recibe Entregas [F]",
+    "af":              "A—F",
+    "gc":              "G—C(horas)",
+    "gf":              "G—F(horas)",
+    "usuario_recibe":  "Usuario Recibe Entregas",
+}
+
+
+def _norm_header(val) -> str:
+    return re.sub(r"\s+", " ", str(val)).strip()
+
+
+def detectar_columnas(ws) -> dict:
+    """Ubica el índice de cada columna relevante a partir de la fila de
+    encabezados (fila 8), tolerando que el orden/número de columnas cambie."""
+    encabezados = [_norm_header(v) for v in ws.row_values(8)]
+    idx = {}
+    for campo, nombre in COLUMNAS_XLS.items():
+        idx[campo] = encabezados.index(nombre) if nombre in encabezados else None
+    faltantes = [nombre for campo, nombre in COLUMNAS_XLS.items() if idx[campo] is None]
+    if faltantes:
+        raise ValueError(f"No se encontraron las columnas: {', '.join(faltantes)}")
+    return idx
+
+
 def leer_xls(filepath: Path, semana: int | None = None) -> list[dict]:
     """Lee un XLS y retorna lista de dicts. semana proviene del nombre del archivo."""
     wb = xlrd.open_workbook(str(filepath))
@@ -205,22 +248,24 @@ def leer_xls(filepath: Path, semana: int | None = None) -> list[dict]:
     if semana is None:
         semana = semana_de_archivo(filepath)
 
+    col = detectar_columnas(ws)
+
     rows = []
     for i in range(9, ws.nrows):
         row = ws.row_values(i)
-        estudio  = str(row[2]).strip() if row[2] else ""
-        depto    = str(row[3]).strip() if row[3] else ""
-        sucursal = str(row[44]).strip() if row[44] else ""
+        estudio  = str(row[col["estudio"]]).strip() if row[col["estudio"]] else ""
+        depto    = str(row[col["depto"]]).strip() if row[col["depto"]] else ""
+        sucursal = str(row[col["sucursal"]]).strip() if row[col["sucursal"]] else ""
 
         if not depto or not sucursal:
             continue
 
-        ag = row[21]
+        ag = row[col["ag"]]
         ag = float(ag) if ag else None
 
-        fecha_alta_raw   = row[19]
-        fecha_recibe_raw = row[39]
-        af_str = str(row[41]).strip() if row[41] else ""
+        fecha_alta_raw   = row[col["fecha_alta"]]
+        fecha_recibe_raw = row[col["fecha_recibe"]]
+        af_str = str(row[col["af"]]).strip() if row[col["af"]] else ""
 
         te = None
         if (isinstance(fecha_recibe_raw, float) and isinstance(fecha_alta_raw, float)
@@ -237,9 +282,11 @@ def leer_xls(filepath: Path, semana: int | None = None) -> list[dict]:
             hora_alta = dt.hour
 
         # Tiempos de proceso adicionales (en horas si son float, else None)
-        gc = float(row[28]) if row[28] and isinstance(row[28], (int, float)) else None
-        gf = float(row[38]) if row[38] and isinstance(row[38], (int, float)) else None
-        usuario_recibe = str(row[40]).strip() if row[40] else ""
+        gc_raw = row[col["gc"]]
+        gf_raw = row[col["gf"]]
+        gc = float(gc_raw) if gc_raw and isinstance(gc_raw, (int, float)) else None
+        gf = float(gf_raw) if gf_raw and isinstance(gf_raw, (int, float)) else None
+        usuario_recibe = str(row[col["usuario_recibe"]]).strip() if row[col["usuario_recibe"]] else ""
 
         rows.append({
             "estudio":         estudio,
