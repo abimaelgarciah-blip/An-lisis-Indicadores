@@ -518,6 +518,40 @@ def leer_todos_chequeos() -> list[dict]:
 
 # ── Lectura de XLS ────────────────────────────────────────────────────────────
 
+# Nombres de columna (fila 8, encabezados) usados para ubicar cada campo por
+# nombre en vez de por índice fijo: el número/orden de columnas varía entre
+# archivos semanales (p.ej. semana 26 agregó una columna "Paciente" que
+# recorrió una posición todo lo que venía después).
+_COLS_LEER_XLS = {
+    "estudio":         "Estudio",
+    "depto":           "Departamento",
+    "sucursal":        "Sucursal",
+    "ag":              "A—G (horas)",
+    "fecha_alta":      "Fecha Alta [G]",
+    "fecha_recibe":    "Fecha Recibe Entregas [F]",
+    "af":              "A—F",
+    "gc":              "G—C(horas)",
+    "gf":              "G—F(horas)",
+    "usuario_recibe":  "Usuario Recibe Entregas",
+}
+
+
+def _norm_header(v) -> str:
+    return re.sub(r"\s+", " ", str(v)).strip() if v else ""
+
+
+def _detectar_columnas_xls(ws) -> dict:
+    """Ubica el índice de cada columna relevante a partir de la fila de
+    encabezados (fila 8), tolerando que el orden/número de columnas cambie."""
+    encabezados = [_norm_header(v) for v in ws.row_values(8)]
+    idx = {campo: (encabezados.index(nombre) if nombre in encabezados else None)
+           for campo, nombre in _COLS_LEER_XLS.items()}
+    faltantes = [nombre for campo, nombre in _COLS_LEER_XLS.items() if idx[campo] is None]
+    if faltantes:
+        raise ValueError(f"Columnas no encontradas en {ws.name}: {', '.join(faltantes)}")
+    return idx
+
+
 def leer_xls(filepath: Path, semana: int | None = None) -> list[dict]:
     """Lee un XLS y retorna lista de dicts. semana proviene del nombre del archivo."""
     wb = xlrd.open_workbook(str(filepath))
@@ -525,22 +559,24 @@ def leer_xls(filepath: Path, semana: int | None = None) -> list[dict]:
     if semana is None:
         semana = semana_de_archivo(filepath)
 
+    c = _detectar_columnas_xls(ws)
+
     rows = []
     for i in range(9, ws.nrows):
         row = ws.row_values(i)
-        estudio  = str(row[2]).strip() if row[2] else ""
-        depto    = str(row[3]).strip() if row[3] else ""
-        sucursal = str(row[44]).strip() if row[44] else ""
+        estudio  = str(row[c["estudio"]]).strip() if row[c["estudio"]] else ""
+        depto    = str(row[c["depto"]]).strip() if row[c["depto"]] else ""
+        sucursal = str(row[c["sucursal"]]).strip() if row[c["sucursal"]] else ""
 
         if not depto or not sucursal:
             continue
 
-        ag = row[21]
+        ag = row[c["ag"]]
         ag = float(ag) if ag else None
 
-        fecha_alta_raw   = row[19]
-        fecha_recibe_raw = row[39]
-        af_str = str(row[41]).strip() if row[41] else ""
+        fecha_alta_raw   = row[c["fecha_alta"]]
+        fecha_recibe_raw = row[c["fecha_recibe"]]
+        af_str = str(row[c["af"]]).strip() if row[c["af"]] else ""
 
         te = None
         if (isinstance(fecha_recibe_raw, float) and isinstance(fecha_alta_raw, float)
@@ -566,9 +602,11 @@ def leer_xls(filepath: Path, semana: int | None = None) -> list[dict]:
             hora_entrega = dt_e.hour
 
         # Tiempos de proceso adicionales (en horas si son float, else None)
-        gc = float(row[28]) if row[28] and isinstance(row[28], (int, float)) else None
-        gf = float(row[38]) if row[38] and isinstance(row[38], (int, float)) else None
-        usuario_recibe = str(row[40]).strip() if row[40] else ""
+        gc_raw = row[c["gc"]]
+        gf_raw = row[c["gf"]]
+        gc = float(gc_raw) if gc_raw and isinstance(gc_raw, (int, float)) else None
+        gf = float(gf_raw) if gf_raw and isinstance(gf_raw, (int, float)) else None
+        usuario_recibe = str(row[c["usuario_recibe"]]).strip() if row[c["usuario_recibe"]] else ""
 
         rows.append({
             "estudio":         estudio,

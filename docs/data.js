@@ -1,9 +1,9 @@
 // Generado automáticamente por procesar.py — no editar a mano
 window.DASHBOARD_DATA = {
-  "generado": "2026-06-27T19:03:14.569472",
+  "generado": "2026-07-17T20:21:55.158678",
   "rango": {
     "inicio": "2026-03-31",
-    "fin": "2026-06-21"
+    "fin": "2026-07-12"
   },
   "semanas": [
     "18",
@@ -13,7 +13,10 @@ window.DASHBOARD_DATA = {
     "22",
     "23",
     "24",
-    "25"
+    "25",
+    "26",
+    "27",
+    "28"
   ],
   "rangos": {
     "18": {
@@ -47,105 +50,117 @@ window.DASHBOARD_DATA = {
     "25": {
       "inicio": "2026-05-29",
       "fin": "2026-06-21"
+    },
+    "26": {
+      "inicio": "2026-06-03",
+      "fin": "2026-06-28"
+    },
+    "27": {
+      "inicio": "2026-05-30",
+      "fin": "2026-07-05"
+    },
+    "28": {
+      "inicio": "2026-06-19",
+      "fin": "2026-07-12"
     }
   },
   "acumulado": [
     {
       "Unidad": "General",
-      "Fecha": "2026-06-21",
-      "indicador": 96.58864090001813,
-      "estudios": 11022,
-      "incumplimiento": 376,
-      "modalidades_total": 14619,
-      "Cardiología": 245,
-      "TE_Cardiología": 3.391128187614577,
-      "Densitometría": 570,
-      "TE_Densitometría": 0.9365884418948554,
-      "Ecosonografía": 1696,
-      "TE_Ecosonografía": 0.7997125197646017,
-      "Mamografía": 682,
-      "TE_Mamografía": 1.1025702811286509,
-      "Radiología": 1251,
-      "TE_Radiología": 0.8639660363168271,
-      "RM": 647,
-      "TE_RM": 2.2947136404688426,
-      "RM_5h": 484,
-      "RM_24h": 162,
+      "Fecha": "2026-07-12",
+      "indicador": 96.65574209083005,
+      "estudios": 14951,
+      "incumplimiento": 500,
+      "modalidades_total": 20168,
+      "Cardiología": 364,
+      "TE_Cardiología": 3.412463065562673,
+      "Densitometría": 643,
+      "TE_Densitometría": 0.9508228869932608,
+      "Ecosonografía": 2211,
+      "TE_Ecosonografía": 0.7902387217018931,
+      "Mamografía": 853,
+      "TE_Mamografía": 1.0791883160165014,
+      "Radiología": 1677,
+      "TE_Radiología": 0.8859947905513487,
+      "RM": 838,
+      "TE_RM": 2.347003516173683,
+      "RM_5h": 630,
+      "RM_24h": 207,
       "RM_48h": 1,
-      "Tomografía": 700,
-      "TE_Tomografía": 1.5016041979048125
+      "Tomografía": 938,
+      "TE_Tomografía": 1.5097404063246203
     },
     {
       "Unidad": "LM",
       "Fecha": "",
-      "indicador": 96.11479890667708,
-      "estudios": 5122,
-      "incumplimiento": 199,
-      "modalidades_total": 6620,
-      "Cardiología": 238,
-      "TE_Cardiología": 3.3912751992510137,
-      "Densitometría": 384,
-      "TE_Densitometría": 0.9322373015954093,
-      "Ecosonografía": 742,
-      "TE_Ecosonografía": 0.7460622499211417,
-      "Mamografía": 294,
-      "TE_Mamografía": 0.7916533485569669,
-      "Radiología": 891,
-      "TE_Radiología": 0.8103734061945436,
-      "RM": 290,
-      "TE_RM": 2.3593888888875623,
-      "RM_5h": 201,
-      "RM_24h": 88,
+      "indicador": 96.14757741887688,
+      "estudios": 6749,
+      "incumplimiento": 260,
+      "modalidades_total": 8835,
+      "Cardiología": 350,
+      "TE_Cardiología": 3.420633205255092,
+      "Densitometría": 420,
+      "TE_Densitometría": 0.9411541265742597,
+      "Ecosonografía": 1012,
+      "TE_Ecosonografía": 0.7381261961034281,
+      "Mamografía": 369,
+      "TE_Mamografía": 0.7783038147169417,
+      "Radiología": 1110,
+      "TE_Radiología": 0.81655178817835,
+      "RM": 383,
+      "TE_RM": 2.4070566094544814,
+      "RM_5h": 269,
+      "RM_24h": 113,
       "RM_48h": 1,
-      "Tomografía": 600,
-      "TE_Tomografía": 1.4342328042367458
+      "Tomografía": 813,
+      "TE_Tomografía": 1.4478702531690573
     },
     {
       "Unidad": "AC",
       "Fecha": "",
-      "indicador": 93.75838926174497,
-      "estudios": 1490,
-      "incumplimiento": 93,
-      "modalidades_total": 1502,
-      "Cardiología": 2,
-      "TE_Cardiología": 3.8156944444344845,
-      "Densitometría": 4,
-      "TE_Densitometría": 0.8869444444135297,
-      "Ecosonografía": 303,
-      "TE_Ecosonografía": 0.9638090128800532,
-      "Mamografía": 2,
-      "TE_Mamografía": 1.6590277777577285,
-      "Radiología": 339,
-      "TE_Radiología": 1.0091585233439357,
-      "RM": 92,
-      "TE_RM": 2.9436241830192396,
-      "RM_5h": 84,
-      "RM_24h": 8,
+      "indicador": 93.68817710786622,
+      "estudios": 2123,
+      "incumplimiento": 134,
+      "modalidades_total": 2146,
+      "Cardiología": 6,
+      "TE_Cardiología": 3.4828240741044283,
+      "Densitometría": 5,
+      "TE_Densitometría": 0.8361111110891215,
+      "Ecosonografía": 385,
+      "TE_Ecosonografía": 0.97275176514711,
+      "Mamografía": 3,
+      "TE_Mamografía": 1.193333333299961,
+      "Radiología": 531,
+      "TE_Radiología": 1.0390800790313026,
+      "RM": 132,
+      "TE_RM": 2.971131602921962,
+      "RM_5h": 121,
+      "RM_24h": 11,
       "RM_48h": 0,
-      "Tomografía": 98,
-      "TE_Tomografía": 2.016659451661444
+      "Tomografía": 120,
+      "TE_Tomografía": 2.050921855922942
     },
     {
       "Unidad": "CH",
       "Fecha": "",
-      "indicador": 97.06390328151986,
-      "estudios": 579,
-      "incumplimiento": 17,
-      "modalidades_total": 584,
+      "indicador": 96.51810584958217,
+      "estudios": 718,
+      "incumplimiento": 25,
+      "modalidades_total": 725,
       "Cardiología": 1,
       "TE_Cardiología": 2.6805555554456078,
       "Densitometría": 2,
       "TE_Densitometría": 1.3868055555503815,
-      "Ecosonografía": 83,
-      "TE_Ecosonografía": 0.6870590277896553,
-      "Mamografía": 1,
-      "TE_Mamografía": 2.156666666676756,
+      "Ecosonografía": 114,
+      "TE_Ecosonografía": 0.6845081549547954,
+      "Mamografía": 2,
+      "TE_Mamografía": 1.630972222192213,
       "Radiología": 1,
       "TE_Radiología": 1.1502777777495794,
-      "RM": 263,
-      "TE_RM": 1.9948062275932077,
-      "RM_5h": 198,
-      "RM_24h": 65,
+      "RM": 320,
+      "TE_RM": 2.012629068457766,
+      "RM_5h": 238,
+      "RM_24h": 82,
       "RM_48h": 0,
       "Tomografía": 1,
       "TE_Tomografía": 1.3897222222876735
@@ -153,15 +168,15 @@ window.DASHBOARD_DATA = {
     {
       "Unidad": "GP",
       "Fecha": "",
-      "indicador": 72.72727272727273,
-      "estudios": 22,
+      "indicador": 75.0,
+      "estudios": 24,
       "incumplimiento": 6,
-      "modalidades_total": 22,
+      "modalidades_total": 26,
       "Cardiología": 0,
       "TE_Cardiología": null,
       "Densitometría": 0,
       "TE_Densitometría": null,
-      "Ecosonografía": 17,
+      "Ecosonografía": 19,
       "TE_Ecosonografía": 0.84236111107748,
       "Mamografía": 1,
       "TE_Mamografía": 2.9938888888573274,
@@ -178,45 +193,45 @@ window.DASHBOARD_DATA = {
     {
       "Unidad": "CM",
       "Fecha": "",
-      "indicador": 95.64541213063764,
-      "estudios": 1286,
-      "incumplimiento": 56,
-      "modalidades_total": 1371,
+      "indicador": 95.89296826384567,
+      "estudios": 1607,
+      "incumplimiento": 66,
+      "modalidades_total": 1722,
       "Cardiología": 1,
       "TE_Cardiología": 1.1908333333558403,
-      "Densitometría": 175,
-      "TE_Densitometría": 0.9361387163545989,
-      "Ecosonografía": 540,
-      "TE_Ecosonografía": 0.8152800546449726,
-      "Mamografía": 380,
-      "TE_Mamografía": 1.3355685286986665,
-      "Radiología": 10,
-      "TE_Radiología": 1.01463888893486,
+      "Densitometría": 211,
+      "TE_Densitometría": 0.9641724537023038,
+      "Ecosonografía": 668,
+      "TE_Ecosonografía": 0.8005081189565791,
+      "Mamografía": 474,
+      "TE_Mamografía": 1.3090621201095785,
+      "Radiología": 12,
+      "TE_Radiología": 0.9501515152038668,
       "RM": 1,
       "TE_RM": 1.4861111111822538,
       "RM_5h": 1,
       "RM_24h": 0,
       "RM_48h": 0,
-      "Tomografía": 0,
-      "TE_Tomografía": null
+      "Tomografía": 1,
+      "TE_Tomografía": 1.4699999999720603
     },
     {
       "Unidad": "MP",
       "Fecha": "",
-      "indicador": 99.92022337455126,
-      "estudios": 2507,
-      "incumplimiento": 2,
-      "modalidades_total": 4499,
-      "Cardiología": 3,
-      "TE_Cardiología": 4.066759259265382,
+      "indicador": 99.89200863930886,
+      "estudios": 3704,
+      "incumplimiento": 4,
+      "modalidades_total": 6679,
+      "Cardiología": 5,
+      "TE_Cardiología": 3.2572777777793815,
       "Densitometría": 2,
       "TE_Densitometría": 1.6287499999743886,
-      "Ecosonografía": 8,
+      "Ecosonografía": 10,
       "TE_Ecosonografía": 0.8074305556001491,
       "Mamografía": 2,
       "TE_Mamografía": 1.110972222260898,
-      "Radiología": 7,
-      "TE_Radiología": 0.7210317459955279,
+      "Radiología": 16,
+      "TE_Radiología": 0.6778174602700996,
       "RM": 0,
       "TE_RM": null,
       "RM_5h": 0,
@@ -228,10 +243,10 @@ window.DASHBOARD_DATA = {
     {
       "Unidad": "LA",
       "Fecha": "",
-      "indicador": 86.66666666666667,
-      "estudios": 15,
-      "incumplimiento": 2,
-      "modalidades_total": 20,
+      "indicador": 82.6086956521739,
+      "estudios": 23,
+      "incumplimiento": 4,
+      "modalidades_total": 32,
       "Cardiología": 0,
       "TE_Cardiología": null,
       "Densitometría": 3,
@@ -240,15 +255,15 @@ window.DASHBOARD_DATA = {
       "TE_Ecosonografía": 1.2473148147691973,
       "Mamografía": 2,
       "TE_Mamografía": 2.0531944444519468,
-      "Radiología": 2,
-      "TE_Radiología": 1.0647222221887205,
-      "RM": 1,
+      "Radiología": 5,
+      "TE_Radiología": 1.210833333316259,
+      "RM": 2,
       "TE_RM": 4.213888888887595,
-      "RM_5h": 0,
+      "RM_5h": 1,
       "RM_24h": 1,
       "RM_48h": 0,
-      "Tomografía": 1,
-      "TE_Tomografía": 1.568611111084465
+      "Tomografía": 3,
+      "TE_Tomografía": 1.439629629603587
     }
   ],
   "por_semana": {
@@ -1867,6 +1882,612 @@ window.DASHBOARD_DATA = {
         "Tomografía": 0,
         "TE_Tomografía": null
       }
+    ],
+    "26": [
+      {
+        "Unidad": "General",
+        "Fecha": "",
+        "indicador": 96.58753709198812,
+        "estudios": 1348,
+        "incumplimiento": 46,
+        "modalidades_total": 1890,
+        "Cardiología": 46,
+        "TE_Cardiología": 3.7899818840656816,
+        "Densitometría": 22,
+        "TE_Densitometría": 1.0412500000064029,
+        "Ecosonografía": 186,
+        "TE_Ecosonografía": 0.7204543994897789,
+        "Mamografía": 55,
+        "TE_Mamografía": 0.9061717171761715,
+        "Radiología": 157,
+        "TE_Radiología": 0.9590804597639864,
+        "RM": 90,
+        "TE_RM": 2.6593459915617315,
+        "RM_5h": 75,
+        "RM_24h": 15,
+        "RM_48h": 0,
+        "Tomografía": 75,
+        "TE_Tomografía": 1.6124047619323911
+      },
+      {
+        "Unidad": "LM",
+        "Fecha": "",
+        "indicador": 96.95885509838999,
+        "estudios": 559,
+        "incumplimiento": 17,
+        "modalidades_total": 763,
+        "Cardiología": 44,
+        "TE_Cardiología": 3.832998737380628,
+        "Densitometría": 8,
+        "TE_Densitometría": 1.0217708333657356,
+        "Ecosonografía": 91,
+        "TE_Ecosonografía": 0.6861913580292215,
+        "Mamografía": 23,
+        "TE_Mamografía": 0.7292753623408751,
+        "Radiología": 80,
+        "TE_Radiología": 0.817585185172502,
+        "RM": 41,
+        "TE_RM": 2.699836182340872,
+        "RM_5h": 34,
+        "RM_24h": 7,
+        "RM_48h": 0,
+        "Tomografía": 67,
+        "TE_Tomografía": 1.603378938666524
+      },
+      {
+        "Unidad": "AC",
+        "Fecha": "",
+        "indicador": 93.5064935064935,
+        "estudios": 231,
+        "incumplimiento": 15,
+        "modalidades_total": 237,
+        "Cardiología": 1,
+        "TE_Cardiología": 4.521111111156642,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 35,
+        "TE_Ecosonografía": 1.0208867521253593,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 73,
+        "TE_Radiología": 1.0914262023210568,
+        "RM": 17,
+        "TE_RM": 3.507351851835847,
+        "RM_5h": 16,
+        "RM_24h": 1,
+        "RM_48h": 0,
+        "Tomografía": 8,
+        "TE_Tomografía": 1.8139814815367572
+      },
+      {
+        "Unidad": "CH",
+        "Fecha": "",
+        "indicador": 91.42857142857143,
+        "estudios": 70,
+        "incumplimiento": 6,
+        "modalidades_total": 70,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 18,
+        "TE_Ecosonografía": 0.7281372549169807,
+        "Mamografía": 1,
+        "TE_Mamografía": 1.1052777777076699,
+        "Radiología": 0,
+        "TE_Radiología": null,
+        "RM": 31,
+        "TE_RM": 2.087377777781803,
+        "RM_5h": 24,
+        "RM_24h": 7,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "GP",
+        "Fecha": "",
+        "indicador": null,
+        "estudios": 0,
+        "incumplimiento": 0,
+        "modalidades_total": 0,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 0,
+        "TE_Ecosonografía": null,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 0,
+        "TE_Radiología": null,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "CM",
+        "Fecha": "",
+        "indicador": 95.87628865979381,
+        "estudios": 97,
+        "incumplimiento": 4,
+        "modalidades_total": 105,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 14,
+        "TE_Densitometría": 1.054236111100181,
+        "Ecosonografía": 41,
+        "TE_Ecosonografía": 0.5990000000063447,
+        "Mamografía": 31,
+        "TE_Mamografía": 1.0309946236497303,
+        "Radiología": 0,
+        "TE_Radiología": null,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "MP",
+        "Fecha": "",
+        "indicador": 99.48453608247422,
+        "estudios": 388,
+        "incumplimiento": 2,
+        "modalidades_total": 712,
+        "Cardiología": 1,
+        "TE_Cardiología": 1.1661111111170612,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 1,
+        "TE_Ecosonografía": null,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 2,
+        "TE_Radiología": 1.4369444445474073,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "LA",
+        "Fecha": "",
+        "indicador": 33.33333333333333,
+        "estudios": 3,
+        "incumplimiento": 2,
+        "modalidades_total": 3,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 0,
+        "TE_Ecosonografía": null,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 2,
+        "TE_Radiología": 1.5926388888910878,
+        "RM": 1,
+        "TE_RM": null,
+        "RM_5h": 1,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      }
+    ],
+    "27": [
+      {
+        "Unidad": "General",
+        "Fecha": "",
+        "indicador": 98.0,
+        "estudios": 1350,
+        "incumplimiento": 27,
+        "modalidades_total": 1872,
+        "Cardiología": 55,
+        "TE_Cardiología": 3.3055241090269707,
+        "Densitometría": 20,
+        "TE_Densitometría": 0.9867810457260074,
+        "Ecosonografía": 147,
+        "TE_Ecosonografía": 0.667438928285574,
+        "Mamografía": 48,
+        "TE_Mamografía": 0.9443518518382916,
+        "Radiología": 137,
+        "TE_Radiología": 0.8976509186258634,
+        "RM": 58,
+        "TE_RM": 2.219285714277898,
+        "RM_5h": 40,
+        "RM_24h": 18,
+        "RM_48h": 0,
+        "Tomografía": 80,
+        "TE_Tomografía": 1.3274859352953896
+      },
+      {
+        "Unidad": "LM",
+        "Fecha": "",
+        "indicador": 96.95340501792114,
+        "estudios": 558,
+        "incumplimiento": 17,
+        "modalidades_total": 731,
+        "Cardiología": 53,
+        "TE_Cardiología": 3.297042483672746,
+        "Densitometría": 13,
+        "TE_Densitometría": 0.8327546296059154,
+        "Ecosonografía": 87,
+        "TE_Ecosonografía": 0.6241503267870833,
+        "Mamografía": 24,
+        "TE_Mamografía": 0.7247800925979391,
+        "Radiología": 63,
+        "TE_Radiología": 0.8196083788653133,
+        "RM": 31,
+        "TE_RM": 2.0154569892404273,
+        "RM_5h": 19,
+        "RM_24h": 12,
+        "RM_48h": 0,
+        "Tomografía": 72,
+        "TE_Tomografía": 1.2133802816830903
+      },
+      {
+        "Unidad": "AC",
+        "Fecha": "",
+        "indicador": 96.69811320754717,
+        "estudios": 212,
+        "incumplimiento": 7,
+        "modalidades_total": 212,
+        "Cardiología": 1,
+        "TE_Cardiología": 3.1588888888363726,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 11,
+        "TE_Ecosonografía": 0.8568888888868968,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 68,
+        "TE_Radiología": 1.0209608378793402,
+        "RM": 14,
+        "TE_RM": 2.95378205126438,
+        "RM_5h": 13,
+        "RM_24h": 1,
+        "RM_48h": 0,
+        "Tomografía": 6,
+        "TE_Tomografía": 2.6618518518516794
+      },
+      {
+        "Unidad": "CH",
+        "Fecha": "",
+        "indicador": 97.61904761904762,
+        "estudios": 42,
+        "incumplimiento": 1,
+        "modalidades_total": 44,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 11,
+        "TE_Ecosonografía": 0.5246111111249775,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 0,
+        "TE_Radiología": null,
+        "RM": 13,
+        "TE_RM": 1.9501388888893416,
+        "RM_5h": 8,
+        "RM_24h": 5,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "GP",
+        "Fecha": "",
+        "indicador": null,
+        "estudios": 0,
+        "incumplimiento": 0,
+        "modalidades_total": 2,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 0,
+        "TE_Ecosonografía": null,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 0,
+        "TE_Radiología": null,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "CM",
+        "Fecha": "",
+        "indicador": 97.84946236559139,
+        "estudios": 93,
+        "incumplimiento": 2,
+        "modalidades_total": 104,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 7,
+        "TE_Densitometría": 1.3564444444142283,
+        "Ecosonografía": 37,
+        "TE_Ecosonografía": 0.7566975308679199,
+        "Mamografía": 24,
+        "TE_Mamografía": 1.1639236110786442,
+        "Radiología": 1,
+        "TE_Radiología": null,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "MP",
+        "Fecha": "",
+        "indicador": 100.0,
+        "estudios": 440,
+        "incumplimiento": 0,
+        "modalidades_total": 770,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 1,
+        "TE_Ecosonografía": null,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 3,
+        "TE_Radiología": 0.08305555541301146,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "LA",
+        "Fecha": "",
+        "indicador": 100.0,
+        "estudios": 3,
+        "incumplimiento": 0,
+        "modalidades_total": 7,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 0,
+        "TE_Ecosonografía": null,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 1,
+        "TE_Radiología": 0.7394444444216788,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 2,
+        "TE_Tomografía": 1.3751388888631482
+      }
+    ],
+    "28": [
+      {
+        "Unidad": "General",
+        "Fecha": "",
+        "indicador": 95.8570268074736,
+        "estudios": 1231,
+        "incumplimiento": 51,
+        "modalidades_total": 1787,
+        "Cardiología": 18,
+        "TE_Cardiología": 3.0517746913731876,
+        "Densitometría": 31,
+        "TE_Densitometría": 1.1435363247874193,
+        "Ecosonografía": 182,
+        "TE_Ecosonografía": 0.8785079840339252,
+        "Mamografía": 68,
+        "TE_Mamografía": 1.0860903814240401,
+        "Radiología": 132,
+        "TE_Radiología": 1.0200160256443689,
+        "RM": 43,
+        "TE_RM": 2.7128888888983056,
+        "RM_5h": 31,
+        "RM_24h": 12,
+        "RM_48h": 0,
+        "Tomografía": 83,
+        "TE_Tomografía": 1.6902896825357208
+      },
+      {
+        "Unidad": "LM",
+        "Fecha": "",
+        "indicador": 94.70588235294117,
+        "estudios": 510,
+        "incumplimiento": 27,
+        "modalidades_total": 721,
+        "Cardiología": 15,
+        "TE_Cardiología": 3.095092592597939,
+        "Densitometría": 15,
+        "TE_Densitometría": 1.2844949494729834,
+        "Ecosonografía": 92,
+        "TE_Ecosonografía": 0.8340401234609696,
+        "Mamografía": 28,
+        "TE_Mamografía": 0.7252380952247351,
+        "Radiología": 76,
+        "TE_Radiología": 0.9044883041029894,
+        "RM": 21,
+        "TE_RM": 3.1474853801283693,
+        "RM_5h": 15,
+        "RM_24h": 6,
+        "RM_48h": 0,
+        "Tomografía": 74,
+        "TE_Tomografía": 1.6705034722217533
+      },
+      {
+        "Unidad": "AC",
+        "Fecha": "",
+        "indicador": 90.0,
+        "estudios": 190,
+        "incumplimiento": 19,
+        "modalidades_total": 195,
+        "Cardiología": 2,
+        "TE_Cardiología": 2.792777777882293,
+        "Densitometría": 1,
+        "TE_Densitometría": 0.6327777777914889,
+        "Ecosonografía": 36,
+        "TE_Ecosonografía": 1.03911111112684,
+        "Mamografía": 1,
+        "TE_Mamografía": 0.2619444443844259,
+        "Radiología": 51,
+        "TE_Radiología": 1.1968475452145064,
+        "RM": 9,
+        "TE_RM": 2.362283950652151,
+        "RM_5h": 8,
+        "RM_24h": 1,
+        "RM_48h": 0,
+        "Tomografía": 8,
+        "TE_Tomografía": 1.9876111110672354
+      },
+      {
+        "Unidad": "CH",
+        "Fecha": "",
+        "indicador": 96.29629629629629,
+        "estudios": 27,
+        "incumplimiento": 1,
+        "modalidades_total": 27,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 2,
+        "TE_Ecosonografía": 1.011111111030914,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 0,
+        "TE_Radiología": null,
+        "RM": 13,
+        "TE_RM": 2.2877314814686542,
+        "RM_5h": 8,
+        "RM_24h": 5,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "GP",
+        "Fecha": "",
+        "indicador": 100.0,
+        "estudios": 2,
+        "incumplimiento": 0,
+        "modalidades_total": 2,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 2,
+        "TE_Ecosonografía": null,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 0,
+        "TE_Radiología": null,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "CM",
+        "Fecha": "",
+        "indicador": 96.94656488549617,
+        "estudios": 131,
+        "incumplimiento": 4,
+        "modalidades_total": 142,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 15,
+        "TE_Densitometría": 1.0692658730341853,
+        "Ecosonografía": 50,
+        "TE_Ecosonografía": 0.8544814814735825,
+        "Mamografía": 39,
+        "TE_Mamografía": 1.373669590650886,
+        "Radiología": 1,
+        "TE_Radiología": 0.3052777778939344,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 1,
+        "TE_Tomografía": 1.4699999999720603
+      },
+      {
+        "Unidad": "MP",
+        "Fecha": "",
+        "indicador": 100.0,
+        "estudios": 369,
+        "incumplimiento": 0,
+        "modalidades_total": 698,
+        "Cardiología": 1,
+        "TE_Cardiología": 2.919999999983702,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 0,
+        "TE_Ecosonografía": null,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 4,
+        "TE_Radiología": 0.9187037036754191,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      },
+      {
+        "Unidad": "LA",
+        "Fecha": "",
+        "indicador": 100.0,
+        "estudios": 2,
+        "incumplimiento": 0,
+        "modalidades_total": 2,
+        "Cardiología": 0,
+        "TE_Cardiología": null,
+        "Densitometría": 0,
+        "TE_Densitometría": null,
+        "Ecosonografía": 0,
+        "TE_Ecosonografía": null,
+        "Mamografía": 0,
+        "TE_Mamografía": null,
+        "Radiología": 0,
+        "TE_Radiología": null,
+        "RM": 0,
+        "TE_RM": null,
+        "RM_5h": 0,
+        "RM_24h": 0,
+        "RM_48h": 0,
+        "Tomografía": 0,
+        "TE_Tomografía": null
+      }
     ]
   },
   "sucursales": {
@@ -1878,46 +2499,22 @@ window.DASHBOARD_DATA = {
     "MP": "Medicina Preventiva",
     "LA": "Las Águilas"
   },
-  "total_registros": 14619,
+  "total_registros": 20168,
   "analisis": {
     "incump_depto": [
       {
-        "depto": "Resonancia Magnética",
-        "total": 2035,
-        "incump": 89,
-        "pct_cumpl": 95.6,
-        "top_estudios": [
-          {
-            "estudio": "RM 3.0T Digital - Cráneo",
-            "n": 15
-          },
-          {
-            "estudio": "E - RM 3.0T Digital - Próstata Multiparamétrica [C]",
-            "n": 12
-          },
-          {
-            "estudio": "RM 1.5T - Cráneo",
-            "n": 6
-          },
-          {
-            "estudio": "RM 1.5T - Columna - Lumbar",
-            "n": 5
-          },
-          {
-            "estudio": "RM 3.0T Digital - Pelvis Femenina (Endometriosis)",
-            "n": 4
-          }
-        ]
-      },
-      {
         "depto": "Radiología",
-        "total": 2201,
-        "incump": 85,
-        "pct_cumpl": 96.1,
+        "total": 3060,
+        "incump": 131,
+        "pct_cumpl": 95.7,
         "top_estudios": [
           {
             "estudio": "RX Tórax - 1P",
-            "n": 12
+            "n": 14
+          },
+          {
+            "estudio": "RX Columna Lumbar - 2P",
+            "n": 10
           },
           {
             "estudio": "RX Panorámica de Miembros Inferiores (Escanometría)",
@@ -1925,27 +2522,79 @@ window.DASHBOARD_DATA = {
           },
           {
             "estudio": "RX Rodillas Comparativas - 2P",
+            "n": 8
+          },
+          {
+            "estudio": "RX Pelvis - 1P",
+            "n": 7
+          }
+        ]
+      },
+      {
+        "depto": "Resonancia Magnética",
+        "total": 2673,
+        "incump": 114,
+        "pct_cumpl": 95.7,
+        "top_estudios": [
+          {
+            "estudio": "RM 3.0T Digital - Cráneo",
+            "n": 19
+          },
+          {
+            "estudio": "E - RM 3.0T Digital - Próstata Multiparamétrica [C]",
+            "n": 13
+          },
+          {
+            "estudio": "RM 1.5T - Cráneo",
+            "n": 9
+          },
+          {
+            "estudio": "RM 1.5T - Columna - Lumbar",
+            "n": 9
+          },
+          {
+            "estudio": "RM 3.0T Digital - Columna - Lumbar",
+            "n": 6
+          }
+        ]
+      },
+      {
+        "depto": "Tomografía Axial Computada",
+        "total": 1418,
+        "incump": 82,
+        "pct_cumpl": 94.2,
+        "top_estudios": [
+          {
+            "estudio": "TAC - Abdomen - Total [C]",
+            "n": 20
+          },
+          {
+            "estudio": "TAC - 2R - Tórax y Abdomen [C]",
+            "n": 14
+          },
+          {
+            "estudio": "TAC - Cráneo",
+            "n": 9
+          },
+          {
+            "estudio": "TAC - Vías Urinarias - UroTAC [C]",
             "n": 7
           },
           {
-            "estudio": "RX Panorámica de Columna Completa AP",
-            "n": 5
-          },
-          {
-            "estudio": "RX Columna Lumbar - 2P",
-            "n": 5
+            "estudio": "TAC - Tórax (Pulmonar o Mediastino) [C]",
+            "n": 6
           }
         ]
       },
       {
         "depto": "Densitometría",
-        "total": 795,
-        "incump": 68,
-        "pct_cumpl": 91.4,
+        "total": 1018,
+        "incump": 77,
+        "pct_cumpl": 92.4,
         "top_estudios": [
           {
             "estudio": "Densitometría de Cadera y Columna Lumbar",
-            "n": 65
+            "n": 74
           },
           {
             "estudio": "Densitometría de 3 Regiones (excepto Cuerpo entero)",
@@ -1954,49 +2603,21 @@ window.DASHBOARD_DATA = {
         ]
       },
       {
-        "depto": "Tomografía Axial Computada",
-        "total": 1025,
-        "incump": 54,
-        "pct_cumpl": 94.7,
-        "top_estudios": [
-          {
-            "estudio": "TAC - Abdomen - Total [C]",
-            "n": 11
-          },
-          {
-            "estudio": "TAC - 2R - Tórax y Abdomen [C]",
-            "n": 9
-          },
-          {
-            "estudio": "TAC - Cráneo",
-            "n": 6
-          },
-          {
-            "estudio": "TAC - Tórax (Pulmonar o Mediastino) [C]",
-            "n": 5
-          },
-          {
-            "estudio": "TAC - Senos Paranasales (SNP)",
-            "n": 4
-          }
-        ]
-      },
-      {
         "depto": "Ecosonografía",
-        "total": 2745,
-        "incump": 43,
-        "pct_cumpl": 98.4,
+        "total": 3704,
+        "incump": 52,
+        "pct_cumpl": 98.6,
         "top_estudios": [
           {
             "estudio": "Eco de Mama",
-            "n": 17
-          },
-          {
-            "estudio": "Eco de Pelvis",
-            "n": 5
+            "n": 20
           },
           {
             "estudio": "Eco de Pelvis Transvaginal",
+            "n": 6
+          },
+          {
+            "estudio": "Eco de Pelvis",
             "n": 5
           },
           {
@@ -2011,29 +2632,57 @@ window.DASHBOARD_DATA = {
       },
       {
         "depto": "Mamografía",
-        "total": 894,
-        "incump": 31,
-        "pct_cumpl": 96.5,
+        "total": 1141,
+        "incump": 35,
+        "pct_cumpl": 96.9,
         "top_estudios": [
           {
             "estudio": "Mamografía - Bilateral",
-            "n": 26
+            "n": 28
           },
           {
             "estudio": "Mamografía - Bilateral con Tomosíntesis",
-            "n": 5
+            "n": 7
+          }
+        ]
+      },
+      {
+        "depto": "Servicios Especiales",
+        "total": 2247,
+        "incump": 18,
+        "pct_cumpl": 99.2,
+        "top_estudios": [
+          {
+            "estudio": "Evaluación Corporal y Nutricional",
+            "n": 8
+          },
+          {
+            "estudio": "Evaluación Médico Internista (2 consultas)",
+            "n": 4
+          },
+          {
+            "estudio": "Complemento - RM 3.0T Digital",
+            "n": 2
+          },
+          {
+            "estudio": "Evaluación Médico Internista (1 consulta)",
+            "n": 2
+          },
+          {
+            "estudio": "Consulta Médica (SME 1 consulta)",
+            "n": 1
           }
         ]
       },
       {
         "depto": "Salud Visual",
-        "total": 739,
-        "incump": 13,
-        "pct_cumpl": 98.2,
+        "total": 1055,
+        "incump": 14,
+        "pct_cumpl": 98.7,
         "top_estudios": [
           {
             "estudio": "Agudeza Visual",
-            "n": 6
+            "n": 7
           },
           {
             "estudio": "Diagnóstico Ojo Seco",
@@ -2055,13 +2704,13 @@ window.DASHBOARD_DATA = {
       },
       {
         "depto": "Cardiología",
-        "total": 1327,
-        "incump": 6,
+        "total": 1937,
+        "incump": 9,
         "pct_cumpl": 99.5,
         "top_estudios": [
           {
             "estudio": "Electrocardiograma",
-            "n": 5
+            "n": 8
           },
           {
             "estudio": "Mapa de 24 horas",
@@ -2070,38 +2719,14 @@ window.DASHBOARD_DATA = {
         ]
       },
       {
-        "depto": "Servicios Especiales",
-        "total": 1520,
-        "incump": 6,
-        "pct_cumpl": 99.6,
-        "top_estudios": [
-          {
-            "estudio": "Evaluación Médico Internista (2 consultas)",
-            "n": 3
-          },
-          {
-            "estudio": "Complemento - RM 3.0T Digital",
-            "n": 1
-          },
-          {
-            "estudio": "Consulta Médica (SME 1 consulta)",
-            "n": 1
-          },
-          {
-            "estudio": "Evaluación Oftalmológica",
-            "n": 1
-          }
-        ]
-      },
-      {
         "depto": "Medicina Nuclear",
-        "total": 317,
-        "incump": 2,
-        "pct_cumpl": 99.4,
+        "total": 434,
+        "incump": 3,
+        "pct_cumpl": 99.3,
         "top_estudios": [
           {
             "estudio": "Gammagrama Óseo",
-            "n": 1
+            "n": 2
           },
           {
             "estudio": "Gammagrama Renal con Filtración Dinámico - Estático",
@@ -2110,10 +2735,22 @@ window.DASHBOARD_DATA = {
         ]
       },
       {
-        "depto": "Paquetes",
-        "total": 122,
+        "depto": "Bioimpedanciología",
+        "total": 327,
         "incump": 2,
-        "pct_cumpl": 98.4,
+        "pct_cumpl": 99.4,
+        "top_estudios": [
+          {
+            "estudio": "Análisis de Composición Corporal",
+            "n": 2
+          }
+        ]
+      },
+      {
+        "depto": "Paquetes",
+        "total": 158,
+        "incump": 2,
+        "pct_cumpl": 98.7,
         "top_estudios": [
           {
             "estudio": "Eco de Mama con Biopsia Unilateral",
@@ -2122,41 +2759,41 @@ window.DASHBOARD_DATA = {
         ]
       },
       {
-        "depto": "Bioimpedanciología",
-        "total": 249,
+        "depto": "Espirometría",
+        "total": 550,
         "incump": 1,
-        "pct_cumpl": 99.6,
+        "pct_cumpl": 99.8,
         "top_estudios": [
           {
-            "estudio": "Análisis de Composición Corporal",
+            "estudio": "Espirometría con Broncodilatador",
             "n": 1
           }
         ]
       },
       {
         "depto": "Eeg Y Mapeo Cerebral",
-        "total": 158,
+        "total": 219,
         "incump": 0,
         "pct_cumpl": 100.0,
         "top_estudios": []
       },
       {
         "depto": "Electromiografía Y Potenciales Evocados",
-        "total": 80,
-        "incump": 0,
-        "pct_cumpl": 100.0,
-        "top_estudios": []
-      },
-      {
-        "depto": "Espirometría",
-        "total": 362,
+        "total": 106,
         "incump": 0,
         "pct_cumpl": 100.0,
         "top_estudios": []
       },
       {
         "depto": "Servicio Dental",
-        "total": 50,
+        "total": 120,
+        "incump": 0,
+        "pct_cumpl": 100.0,
+        "top_estudios": []
+      },
+      {
+        "depto": "Chequeos Médicos",
+        "total": 1,
         "incump": 0,
         "pct_cumpl": 100.0,
         "top_estudios": []
@@ -2165,43 +2802,43 @@ window.DASHBOARD_DATA = {
     "top_estudios_incump": [
       {
         "estudio": "Densitometría de Cadera y Columna Lumbar",
-        "n": 65
+        "n": 74
       },
       {
         "estudio": "Mamografía - Bilateral",
-        "n": 26
+        "n": 28
       },
       {
         "estudio": "Eco de Mama",
-        "n": 17
-      },
-      {
-        "estudio": "RM 3.0T Digital - Cráneo",
-        "n": 15
-      },
-      {
-        "estudio": "RX Tórax - 1P",
-        "n": 12
-      },
-      {
-        "estudio": "E - RM 3.0T Digital - Próstata Multiparamétrica [C]",
-        "n": 12
+        "n": 20
       },
       {
         "estudio": "TAC - Abdomen - Total [C]",
-        "n": 11
+        "n": 20
       },
       {
-        "estudio": "RX Panorámica de Miembros Inferiores (Escanometría)",
-        "n": 9
+        "estudio": "RM 3.0T Digital - Cráneo",
+        "n": 19
+      },
+      {
+        "estudio": "RX Tórax - 1P",
+        "n": 14
       },
       {
         "estudio": "TAC - 2R - Tórax y Abdomen [C]",
-        "n": 9
+        "n": 14
       },
       {
-        "estudio": "RX Rodillas Comparativas - 2P",
-        "n": 7
+        "estudio": "E - RM 3.0T Digital - Próstata Multiparamétrica [C]",
+        "n": 13
+      },
+      {
+        "estudio": "RX Columna Lumbar - 2P",
+        "n": 10
+      },
+      {
+        "estudio": "RM 1.5T - Cráneo",
+        "n": 9
       }
     ],
     "calor_deptos": [
@@ -2224,7 +2861,7 @@ window.DASHBOARD_DATA = {
     ],
     "calor": {
       "Cardiología": {
-        "LM": 98.6,
+        "LM": 98.5,
         "AC": 100.0,
         "CH": 100.0,
         "GP": null,
@@ -2233,247 +2870,247 @@ window.DASHBOARD_DATA = {
         "LA": null
       },
       "Densitometría": {
-        "LM": 89.0,
-        "AC": 100.0,
+        "LM": 90.7,
+        "AC": 88.9,
         "CH": 100.0,
         "GP": null,
-        "CM": 92.4,
+        "CM": 92.1,
         "MP": 100.0,
         "LA": 60.0
       },
       "Ecosonografía": {
-        "LM": 98.6,
-        "AC": 98.3,
-        "CH": 98.2,
-        "GP": 77.8,
-        "CM": 97.1,
-        "MP": 100.0,
+        "LM": 98.8,
+        "AC": 98.1,
+        "CH": 98.6,
+        "GP": 80.0,
+        "CM": 97.3,
+        "MP": 99.8,
         "LA": 100.0
       },
       "Mamografía": {
-        "LM": 97.8,
-        "AC": 50.0,
+        "LM": 98.0,
+        "AC": 66.7,
         "CH": 100.0,
         "GP": 0.0,
-        "CM": 95.1,
+        "CM": 95.5,
         "MP": 100.0,
         "LA": 100.0
       },
       "Radiología": {
-        "LM": 95.1,
-        "AC": 93.3,
+        "LM": 94.0,
+        "AC": 93.2,
         "CH": 100.0,
         "GP": 100.0,
-        "CM": 90.9,
-        "MP": 99.7,
-        "LA": 100.0
+        "CM": 95.0,
+        "MP": 99.8,
+        "LA": 80.0
       },
       "Resonancia Magnética": {
         "LM": 96.5,
-        "AC": 92.9,
-        "CH": 96.7,
+        "AC": 94.1,
+        "CH": 95.9,
         "GP": 50.0,
         "CM": 100.0,
         "MP": 100.0,
-        "LA": 100.0
+        "LA": 75.0
       },
       "Tomografía Axial Computada": {
-        "LM": 96.1,
-        "AC": 89.2,
+        "LM": 96.0,
+        "AC": 87.5,
         "CH": 100.0,
         "GP": null,
-        "CM": null,
+        "CM": 100.0,
         "MP": null,
         "LA": 100.0
       }
     },
     "tiempos_modal": {
       "Cardiología": {
-        "gc_avg": 2.18,
-        "gf_avg": 3.03,
-        "n": 245
+        "gc_avg": 2.35,
+        "gf_avg": 3.12,
+        "n": 364
       },
       "Densitometría": {
-        "gc_avg": 1.18,
-        "gf_avg": 1.2,
-        "n": 570
+        "gc_avg": 1.2,
+        "gf_avg": 1.21,
+        "n": 643
       },
       "Ecosonografía": {
         "gc_avg": 1.39,
         "gf_avg": 1.33,
-        "n": 1696
+        "n": 2211
       },
       "Mamografía": {
-        "gc_avg": 1.3,
-        "gf_avg": 1.31,
-        "n": 682
+        "gc_avg": 1.27,
+        "gf_avg": 1.29,
+        "n": 853
       },
       "Radiología": {
-        "gc_avg": 1.21,
-        "gf_avg": 1.21,
-        "n": 1251
+        "gc_avg": 1.24,
+        "gf_avg": 1.24,
+        "n": 1677
       },
       "RM": {
-        "gc_avg": 1.96,
-        "gf_avg": 2.17,
-        "n": 647
+        "gc_avg": 2.0,
+        "gf_avg": 2.22,
+        "n": 838
       },
       "Tomografía": {
-        "gc_avg": 1.31,
-        "gf_avg": 1.32,
-        "n": 700
+        "gc_avg": 1.36,
+        "gf_avg": 1.36,
+        "n": 938
       }
     },
     "usuarios_recibe": [
       {
         "usuario": "Mora Ponce Samanta Noemi",
-        "total": 4230,
-        "incump": 118,
-        "pct_cumpl": 97.2,
+        "total": 5597,
+        "incump": 142,
+        "pct_cumpl": 97.5,
         "top_deptos": [
           {
             "depto": "Ecosonografía",
-            "n": 794
+            "n": 1046
           },
           {
             "depto": "Resonancia Magnética",
-            "n": 713
+            "n": 941
           },
           {
             "depto": "Radiología",
-            "n": 694
+            "n": 849
           }
         ]
       },
       {
         "usuario": "Cortés Vázquez Graciela",
-        "total": 2018,
-        "incump": 15,
-        "pct_cumpl": 99.3,
+        "total": 3014,
+        "incump": 19,
+        "pct_cumpl": 99.4,
         "top_deptos": [
           {
             "depto": "Cardiología",
-            "n": 603
+            "n": 893
           },
           {
             "depto": "Ecosonografía",
-            "n": 354
+            "n": 496
           },
           {
             "depto": "Radiología",
-            "n": 310
+            "n": 452
           }
         ]
       },
       {
         "usuario": "Rios Meza Oswaldo Josue",
-        "total": 1979,
-        "incump": 79,
+        "total": 2661,
+        "incump": 107,
         "pct_cumpl": 96.0,
         "top_deptos": [
           {
             "depto": "Radiología",
-            "n": 342
-          },
-          {
-            "depto": "Resonancia Magnética",
-            "n": 282
+            "n": 413
           },
           {
             "depto": "Medicina Nuclear",
-            "n": 277
+            "n": 378
+          },
+          {
+            "depto": "Resonancia Magnética",
+            "n": 377
           }
         ]
       },
       {
         "usuario": "González Pérez Humberto",
-        "total": 1651,
-        "incump": 1,
-        "pct_cumpl": 99.9,
+        "total": 2552,
+        "incump": 7,
+        "pct_cumpl": 99.7,
         "top_deptos": [
           {
-            "depto": "Radiología",
-            "n": 363
+            "depto": "Ecosonografía",
+            "n": 570
           },
           {
-            "depto": "Ecosonografía",
-            "n": 362
+            "depto": "Radiología",
+            "n": 563
           },
           {
             "depto": "Cardiología",
-            "n": 309
-          }
-        ]
-      },
-      {
-        "usuario": "Gonzalez Medina Nestor Alan",
-        "total": 714,
-        "incump": 49,
-        "pct_cumpl": 93.1,
-        "top_deptos": [
-          {
-            "depto": "Resonancia Magnética",
-            "n": 242
-          },
-          {
-            "depto": "Radiología",
-            "n": 227
-          },
-          {
-            "depto": "Ecosonografía",
-            "n": 147
-          }
-        ]
-      },
-      {
-        "usuario": "Macías Rodríguez Karla Lizbet",
-        "total": 713,
-        "incump": 28,
-        "pct_cumpl": 96.1,
-        "top_deptos": [
-          {
-            "depto": "Ecosonografía",
-            "n": 313
-          },
-          {
-            "depto": "Mamografía",
-            "n": 228
-          },
-          {
-            "depto": "Densitometría",
-            "n": 111
+            "n": 457
           }
         ]
       },
       {
         "usuario": "Enriquez Velazquez Manuel",
-        "total": 687,
-        "incump": 36,
-        "pct_cumpl": 94.8,
+        "total": 1033,
+        "incump": 53,
+        "pct_cumpl": 94.9,
         "top_deptos": [
           {
+            "depto": "Radiología",
+            "n": 317
+          },
+          {
             "depto": "Resonancia Magnética",
-            "n": 229
+            "n": 312
           },
           {
             "depto": "Ecosonografía",
-            "n": 173
-          },
+            "n": 230
+          }
+        ]
+      },
+      {
+        "usuario": "Gonzalez Medina Nestor Alan",
+        "total": 952,
+        "incump": 71,
+        "pct_cumpl": 92.5,
+        "top_deptos": [
           {
             "depto": "Radiología",
-            "n": 169
+            "n": 328
+          },
+          {
+            "depto": "Resonancia Magnética",
+            "n": 323
+          },
+          {
+            "depto": "Ecosonografía",
+            "n": 172
+          }
+        ]
+      },
+      {
+        "usuario": "Macías Rodríguez Karla Lizbet",
+        "total": 903,
+        "incump": 33,
+        "pct_cumpl": 96.3,
+        "top_deptos": [
+          {
+            "depto": "Ecosonografía",
+            "n": 397
+          },
+          {
+            "depto": "Mamografía",
+            "n": 291
+          },
+          {
+            "depto": "Densitometría",
+            "n": 138
           }
         ]
       },
       {
         "usuario": "Valdez Aguilar Alberto de Jesús",
-        "total": 484,
+        "total": 635,
         "incump": 0,
         "pct_cumpl": 100.0,
         "top_deptos": [
           {
             "depto": "Servicios Especiales",
-            "n": 482
+            "n": 633
           },
           {
             "depto": "Espirometría",
@@ -2483,85 +3120,105 @@ window.DASHBOARD_DATA = {
       },
       {
         "usuario": "Ceballos Romero Casandra",
-        "total": 448,
+        "total": 604,
         "incump": 3,
-        "pct_cumpl": 99.3,
+        "pct_cumpl": 99.5,
         "top_deptos": [
           {
             "depto": "Servicios Especiales",
-            "n": 448
+            "n": 604
           }
         ]
       },
       {
         "usuario": "Contreras Sánchez Janette",
-        "total": 314,
-        "incump": 6,
-        "pct_cumpl": 98.1,
+        "total": 387,
+        "incump": 8,
+        "pct_cumpl": 97.9,
         "top_deptos": [
           {
             "depto": "Resonancia Magnética",
-            "n": 240
+            "n": 289
           },
           {
             "depto": "Ecosonografía",
-            "n": 74
+            "n": 98
           }
         ]
       },
       {
         "usuario": "Chavez Jimenez America",
-        "total": 288,
-        "incump": 14,
+        "total": 371,
+        "incump": 18,
         "pct_cumpl": 95.1,
         "top_deptos": [
           {
             "depto": "Ecosonografía",
-            "n": 148
+            "n": 189
           },
           {
             "depto": "Mamografía",
-            "n": 79
+            "n": 101
           },
           {
             "depto": "Densitometría",
-            "n": 43
+            "n": 52
           }
         ]
       },
       {
         "usuario": "Angel Guzman Yadyra Jannet",
-        "total": 271,
+        "total": 309,
         "incump": 11,
-        "pct_cumpl": 95.9,
+        "pct_cumpl": 96.4,
         "top_deptos": [
           {
             "depto": "Ecosonografía",
-            "n": 164
+            "n": 192
           },
           {
             "depto": "Densitometría",
-            "n": 49
+            "n": 54
           },
           {
             "depto": "Mamografía",
-            "n": 41
+            "n": 44
+          }
+        ]
+      },
+      {
+        "usuario": "Tabares Martínez Hugo",
+        "total": 216,
+        "incump": 9,
+        "pct_cumpl": 95.8,
+        "top_deptos": [
+          {
+            "depto": "Radiología",
+            "n": 57
+          },
+          {
+            "depto": "Resonancia Magnética",
+            "n": 46
+          },
+          {
+            "depto": "Tomografía Axial Computada",
+            "n": 45
           }
         ]
       },
       {
         "usuario": "Ponce Sanchez Brayaan Yahir",
-        "total": 158,
-        "incump": 3,
-        "pct_cumpl": 98.1,
+        "total": 195,
+        "incump": 9,
+        "pct_cumpl": 95.4,
         "top_deptos": [
           {
             "depto": "Resonancia Magnética",
-            "n": 131
+            "n": 167
           },
           {
             "depto": "Ecosonografía",
-            "n": 23
+            "n": 24
           },
           {
             "depto": "Salud Visual",
@@ -2570,82 +3227,62 @@ window.DASHBOARD_DATA = {
         ]
       },
       {
-        "usuario": "Tabares Martínez Hugo",
-        "total": 123,
-        "incump": 6,
-        "pct_cumpl": 95.1,
+        "usuario": "Anaya Constante Monica",
+        "total": 165,
+        "incump": 7,
+        "pct_cumpl": 95.8,
         "top_deptos": [
           {
-            "depto": "Radiología",
-            "n": 37
+            "depto": "Tomografía Axial Computada",
+            "n": 78
           },
           {
             "depto": "Resonancia Magnética",
-            "n": 26
-          },
-          {
-            "depto": "Tomografía Axial Computada",
-            "n": 25
-          }
-        ]
-      },
-      {
-        "usuario": "Anaya Constante Monica",
-        "total": 117,
-        "incump": 3,
-        "pct_cumpl": 97.4,
-        "top_deptos": [
-          {
-            "depto": "Tomografía Axial Computada",
-            "n": 52
+            "n": 29
           },
           {
             "depto": "Ecosonografía",
-            "n": 22
-          },
-          {
-            "depto": "Resonancia Magnética",
-            "n": 21
+            "n": 27
           }
         ]
       },
       {
         "usuario": "Martinez Andrade Sandra",
-        "total": 92,
-        "incump": 0,
-        "pct_cumpl": 100.0,
+        "total": 136,
+        "incump": 3,
+        "pct_cumpl": 97.8,
         "top_deptos": [
           {
             "depto": "Mamografía",
-            "n": 70
+            "n": 88
+          },
+          {
+            "depto": "Ecosonografía",
+            "n": 25
+          },
+          {
+            "depto": "Medicina Nuclear",
+            "n": 7
+          }
+        ]
+      },
+      {
+        "usuario": "Garcia Hernandez Abimael",
+        "total": 114,
+        "incump": 23,
+        "pct_cumpl": 79.8,
+        "top_deptos": [
+          {
+            "depto": "Resonancia Magnética",
+            "n": 29
           },
           {
             "depto": "Ecosonografía",
             "n": 21
           },
           {
-            "depto": "Servicios Especiales",
-            "n": 1
-          }
-        ]
-      },
-      {
-        "usuario": "Garcia Hernandez Abimael",
-        "total": 80,
-        "incump": 18,
-        "pct_cumpl": 77.5,
-        "top_deptos": [
-          {
-            "depto": "Resonancia Magnética",
-            "n": 20
-          },
-          {
             "depto": "Radiología",
-            "n": 15
-          },
-          {
-            "depto": "Ecosonografía",
-            "n": 13
+            "n": 18
           }
         ]
       },
@@ -2671,73 +3308,101 @@ window.DASHBOARD_DATA = {
       },
       {
         "usuario": "García Araiza Jaime Damián",
-        "total": 60,
+        "total": 69,
         "incump": 4,
-        "pct_cumpl": 93.3,
+        "pct_cumpl": 94.2,
         "top_deptos": [
           {
             "depto": "Resonancia Magnética",
-            "n": 50
+            "n": 57
           },
           {
             "depto": "Ecosonografía",
-            "n": 10
+            "n": 12
           }
         ]
       },
       {
         "usuario": "Garcia Godinez Laura Matilde",
-        "total": 36,
-        "incump": 5,
-        "pct_cumpl": 86.1,
+        "total": 47,
+        "incump": 8,
+        "pct_cumpl": 83.0,
         "top_deptos": [
           {
             "depto": "Tomografía Axial Computada",
-            "n": 16
+            "n": 17
+          },
+          {
+            "depto": "Ecosonografía",
+            "n": 10
           },
           {
             "depto": "Radiología",
-            "n": 6
-          },
-          {
-            "depto": "Salud Visual",
-            "n": 6
+            "n": 9
           }
         ]
       },
       {
         "usuario": "Estrada Valle Gloria Itzel",
-        "total": 31,
+        "total": 41,
         "incump": 0,
         "pct_cumpl": 100.0,
         "top_deptos": [
           {
             "depto": "Resonancia Magnética",
-            "n": 28
+            "n": 34
           },
           {
             "depto": "Ecosonografía",
-            "n": 3
+            "n": 7
           }
         ]
       },
       {
         "usuario": "Carrillo Vazquez Celin",
-        "total": 20,
+        "total": 28,
         "incump": 0,
         "pct_cumpl": 100.0,
         "top_deptos": [
           {
             "depto": "Mamografía",
-            "n": 7
+            "n": 8
           },
           {
             "depto": "Ecosonografía",
-            "n": 7
+            "n": 8
           },
           {
             "depto": "Densitometría",
-            "n": 5
+            "n": 6
+          }
+        ]
+      },
+      {
+        "usuario": "Gallegos Espinoza Mayra",
+        "total": 20,
+        "incump": 0,
+        "pct_cumpl": 100.0,
+        "top_deptos": [
+          {
+            "depto": "Servicios Especiales",
+            "n": 20
+          }
+        ]
+      },
+      {
+        "usuario": "Contreras Castro Alexis",
+        "total": 12,
+        "incump": 0,
+        "pct_cumpl": 100.0,
+        "top_deptos": [
+          {
+            "depto": "Resonancia Magnética",
+            "n": 10
+          },
+          {
+            "depto": "Ecosonografía",
+            "n": 2
           }
         ]
       },
@@ -2754,26 +3419,26 @@ window.DASHBOARD_DATA = {
         ]
       },
       {
-        "usuario": "Contreras Castro Alexis",
-        "total": 5,
-        "incump": 0,
-        "pct_cumpl": 100.0,
+        "usuario": "Ochoa Roman Ana Lidia",
+        "total": 6,
+        "incump": 4,
+        "pct_cumpl": 33.3,
         "top_deptos": [
           {
-            "depto": "Resonancia Magnética",
-            "n": 5
+            "depto": "Servicios Especiales",
+            "n": 6
           }
         ]
       },
       {
         "usuario": "Contreras Saldaña Oscar",
-        "total": 3,
+        "total": 4,
         "incump": 0,
         "pct_cumpl": 100.0,
         "top_deptos": [
           {
             "depto": "Ecosonografía",
-            "n": 1
+            "n": 2
           },
           {
             "depto": "Mamografía",
@@ -2817,27 +3482,27 @@ window.DASHBOARD_DATA = {
     "dist_af": [
       {
         "hora": 0,
-        "n": 288
+        "n": 383
       },
       {
         "hora": 1,
-        "n": 45
+        "n": 62
       },
       {
         "hora": 2,
-        "n": 19
+        "n": 26
       },
       {
         "hora": 3,
-        "n": 2
-      },
-      {
-        "hora": 4,
         "n": 3
       },
       {
+        "hora": 4,
+        "n": 5
+      },
+      {
         "hora": 5,
-        "n": 2
+        "n": 4
       },
       {
         "hora": 6,
@@ -2865,23 +3530,23 @@ window.DASHBOARD_DATA = {
       },
       {
         "hora": 12,
-        "n": 4
+        "n": 6
       },
       {
         "hora": 13,
-        "n": 3
-      },
-      {
-        "hora": 14,
         "n": 4
       },
       {
-        "hora": 15,
+        "hora": 14,
         "n": 5
       },
       {
+        "hora": 15,
+        "n": 7
+      },
+      {
         "hora": 16,
-        "n": 2
+        "n": 8
       },
       {
         "hora": 17,
@@ -2889,7 +3554,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "hora": 18,
-        "n": 3
+        "n": 5
       },
       {
         "hora": 19,
@@ -2897,7 +3562,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "hora": 20,
-        "n": 2
+        "n": 3
       },
       {
         "hora": 21,
@@ -2909,7 +3574,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "hora": 23,
-        "n": 2
+        "n": 3
       }
     ],
     "calor_hora": {
@@ -2920,7 +3585,7 @@ window.DASHBOARD_DATA = {
         "10": 1,
         "11": 0,
         "12": 0,
-        "13": 0,
+        "13": 1,
         "14": 0,
         "15": 0,
         "16": 0,
@@ -2932,13 +3597,13 @@ window.DASHBOARD_DATA = {
       },
       "Cardiología": {
         "7": 0,
-        "8": 3,
+        "8": 4,
         "9": 1,
         "10": 0,
         "11": 0,
         "12": 0,
         "13": 1,
-        "14": 0,
+        "14": 2,
         "15": 0,
         "16": 0,
         "17": 1,
@@ -2949,33 +3614,50 @@ window.DASHBOARD_DATA = {
       },
       "Densitometría": {
         "7": 1,
-        "8": 5,
+        "8": 6,
         "9": 5,
-        "10": 11,
-        "11": 11,
-        "12": 8,
-        "13": 7,
-        "14": 4,
+        "10": 12,
+        "11": 13,
+        "12": 10,
+        "13": 8,
+        "14": 5,
         "15": 4,
         "16": 3,
         "17": 5,
         "18": 2,
-        "19": 2,
+        "19": 3,
         "20": 0,
         "21": 0
       },
       "Ecosonografía": {
         "7": 2,
-        "8": 6,
-        "9": 11,
-        "10": 6,
-        "11": 3,
+        "8": 7,
+        "9": 15,
+        "10": 7,
+        "11": 4,
         "12": 4,
         "13": 4,
         "14": 3,
         "15": 1,
-        "16": 2,
+        "16": 3,
         "17": 1,
+        "18": 0,
+        "19": 1,
+        "20": 0,
+        "21": 0
+      },
+      "Espirometría": {
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1,
+        "16": 0,
+        "17": 0,
         "18": 0,
         "19": 0,
         "20": 0,
@@ -2983,10 +3665,10 @@ window.DASHBOARD_DATA = {
       },
       "Mamografía": {
         "7": 1,
-        "8": 4,
+        "8": 6,
         "9": 4,
         "10": 5,
-        "11": 2,
+        "11": 3,
         "12": 1,
         "13": 3,
         "14": 4,
@@ -2994,7 +3676,7 @@ window.DASHBOARD_DATA = {
         "16": 2,
         "17": 1,
         "18": 2,
-        "19": 2,
+        "19": 3,
         "20": 0,
         "21": 0
       },
@@ -3003,7 +3685,7 @@ window.DASHBOARD_DATA = {
         "8": 0,
         "9": 0,
         "10": 1,
-        "11": 0,
+        "11": 1,
         "12": 0,
         "13": 0,
         "14": 0,
@@ -3034,42 +3716,42 @@ window.DASHBOARD_DATA = {
       },
       "Radiología": {
         "7": 2,
-        "8": 2,
-        "9": 9,
-        "10": 13,
-        "11": 11,
-        "12": 8,
-        "13": 14,
-        "14": 10,
-        "15": 6,
-        "16": 5,
-        "17": 2,
+        "8": 5,
+        "9": 12,
+        "10": 19,
+        "11": 14,
+        "12": 12,
+        "13": 21,
+        "14": 19,
+        "15": 15,
+        "16": 6,
+        "17": 3,
         "18": 0,
         "19": 0,
         "20": 3,
         "21": 0
       },
       "Resonancia Magnética": {
-        "7": 2,
+        "7": 3,
         "8": 10,
-        "9": 12,
-        "10": 14,
-        "11": 8,
-        "12": 6,
-        "13": 6,
-        "14": 3,
-        "15": 9,
+        "9": 15,
+        "10": 15,
+        "11": 9,
+        "12": 10,
+        "13": 8,
+        "14": 6,
+        "15": 11,
         "16": 4,
-        "17": 5,
-        "18": 5,
-        "19": 3,
+        "17": 6,
+        "18": 10,
+        "19": 5,
         "20": 2,
         "21": 0
       },
       "Salud Visual": {
         "7": 0,
         "8": 0,
-        "9": 1,
+        "9": 2,
         "10": 0,
         "11": 0,
         "12": 2,
@@ -3085,13 +3767,13 @@ window.DASHBOARD_DATA = {
       },
       "Servicios Especiales": {
         "7": 0,
-        "8": 3,
-        "9": 2,
-        "10": 0,
+        "8": 7,
+        "9": 6,
+        "10": 1,
         "11": 1,
-        "12": 0,
-        "13": 0,
-        "14": 0,
+        "12": 1,
+        "13": 1,
+        "14": 1,
         "15": 0,
         "16": 0,
         "17": 0,
@@ -3102,36 +3784,36 @@ window.DASHBOARD_DATA = {
       },
       "Tomografía Axial Computada": {
         "7": 2,
-        "8": 10,
-        "9": 6,
-        "10": 7,
-        "11": 4,
+        "8": 14,
+        "9": 11,
+        "10": 12,
+        "11": 11,
         "12": 11,
-        "13": 6,
+        "13": 9,
         "14": 4,
-        "15": 1,
+        "15": 2,
         "16": 2,
         "17": 0,
-        "18": 0,
+        "18": 3,
         "19": 0,
         "20": 1,
         "21": 0
       }
     },
     "calor_hora_total": {
-      "7": 11,
-      "8": 43,
-      "9": 52,
-      "10": 58,
-      "11": 40,
-      "12": 40,
-      "13": 42,
-      "14": 33,
-      "15": 22,
-      "16": 18,
-      "17": 18,
-      "18": 10,
-      "19": 7,
+      "7": 12,
+      "8": 59,
+      "9": 72,
+      "10": 73,
+      "11": 56,
+      "12": 51,
+      "13": 57,
+      "14": 49,
+      "15": 35,
+      "16": 20,
+      "17": 20,
+      "18": 18,
+      "19": 12,
       "20": 6,
       "21": 0
     },
@@ -3140,6 +3822,7 @@ window.DASHBOARD_DATA = {
       "Cardiología",
       "Densitometría",
       "Ecosonografía",
+      "Espirometría",
       "Mamografía",
       "Medicina Nuclear",
       "Paquetes",
@@ -3168,7 +3851,7 @@ window.DASHBOARD_DATA = {
     ],
     "calor_entrega": {
       "Bioimpedanciología": {
-        "7": 0,
+        "7": 1,
         "8": 0,
         "9": 0,
         "10": 0,
@@ -3186,12 +3869,12 @@ window.DASHBOARD_DATA = {
       },
       "Cardiología": {
         "7": 0,
-        "8": 0,
+        "8": 1,
         "9": 0,
         "10": 0,
-        "11": 0,
+        "11": 1,
         "12": 0,
-        "13": 4,
+        "13": 5,
         "14": 0,
         "15": 0,
         "16": 0,
@@ -3204,15 +3887,15 @@ window.DASHBOARD_DATA = {
       "Densitometría": {
         "7": 2,
         "8": 2,
-        "9": 4,
+        "9": 5,
         "10": 6,
         "11": 8,
-        "12": 11,
-        "13": 3,
-        "14": 10,
-        "15": 6,
-        "16": 2,
-        "17": 6,
+        "12": 12,
+        "13": 5,
+        "14": 11,
+        "15": 7,
+        "16": 4,
+        "17": 7,
         "18": 2,
         "19": 4,
         "20": 2,
@@ -3220,13 +3903,13 @@ window.DASHBOARD_DATA = {
       },
       "Ecosonografía": {
         "7": 0,
-        "8": 0,
-        "9": 4,
-        "10": 4,
-        "11": 6,
+        "8": 2,
+        "9": 7,
+        "10": 5,
+        "11": 7,
         "12": 8,
-        "13": 6,
-        "14": 4,
+        "13": 7,
+        "14": 5,
         "15": 1,
         "16": 4,
         "17": 1,
@@ -3235,12 +3918,29 @@ window.DASHBOARD_DATA = {
         "20": 2,
         "21": 0
       },
+      "Espirometría": {
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 1,
+        "20": 0,
+        "21": 0
+      },
       "Mamografía": {
         "7": 4,
         "8": 0,
-        "9": 3,
-        "10": 4,
-        "11": 4,
+        "9": 5,
+        "10": 5,
+        "11": 5,
         "12": 5,
         "13": 3,
         "14": 1,
@@ -3260,7 +3960,7 @@ window.DASHBOARD_DATA = {
         "11": 0,
         "12": 0,
         "13": 0,
-        "14": 0,
+        "14": 1,
         "15": 0,
         "16": 0,
         "17": 0,
@@ -3290,33 +3990,33 @@ window.DASHBOARD_DATA = {
         "7": 1,
         "8": 3,
         "9": 4,
-        "10": 4,
-        "11": 6,
-        "12": 5,
-        "13": 16,
-        "14": 8,
-        "15": 13,
-        "16": 10,
-        "17": 8,
-        "18": 6,
-        "19": 0,
+        "10": 6,
+        "11": 11,
+        "12": 8,
+        "13": 19,
+        "14": 14,
+        "15": 16,
+        "16": 14,
+        "17": 24,
+        "18": 9,
+        "19": 1,
         "20": 1,
         "21": 0
       },
       "Resonancia Magnética": {
-        "7": 4,
-        "8": 2,
+        "7": 5,
+        "8": 3,
         "9": 12,
-        "10": 6,
+        "10": 12,
         "11": 9,
-        "12": 6,
+        "12": 8,
         "13": 4,
         "14": 5,
-        "15": 13,
-        "16": 9,
-        "17": 9,
-        "18": 8,
-        "19": 2,
+        "15": 16,
+        "16": 11,
+        "17": 11,
+        "18": 14,
+        "19": 4,
         "20": 0,
         "21": 0
       },
@@ -3326,7 +4026,7 @@ window.DASHBOARD_DATA = {
         "9": 0,
         "10": 3,
         "11": 0,
-        "12": 0,
+        "12": 1,
         "13": 1,
         "14": 2,
         "15": 4,
@@ -3342,15 +4042,15 @@ window.DASHBOARD_DATA = {
         "8": 0,
         "9": 0,
         "10": 1,
-        "11": 1,
-        "12": 0,
+        "11": 2,
+        "12": 3,
         "13": 0,
-        "14": 1,
-        "15": 0,
-        "16": 0,
+        "14": 3,
+        "15": 2,
+        "16": 2,
         "17": 2,
-        "18": 0,
-        "19": 0,
+        "18": 1,
+        "19": 1,
         "20": 0,
         "21": 0
       },
@@ -3358,99 +4058,99 @@ window.DASHBOARD_DATA = {
         "7": 0,
         "8": 0,
         "9": 0,
-        "10": 9,
-        "11": 6,
-        "12": 5,
-        "13": 9,
-        "14": 7,
-        "15": 5,
-        "16": 5,
-        "17": 5,
-        "18": 1,
-        "19": 0,
-        "20": 2,
+        "10": 13,
+        "11": 8,
+        "12": 6,
+        "13": 13,
+        "14": 12,
+        "15": 7,
+        "16": 6,
+        "17": 8,
+        "18": 3,
+        "19": 2,
+        "20": 4,
         "21": 0
       }
     },
     "calor_entrega_total": {
-      "7": 12,
-      "8": 7,
-      "9": 27,
-      "10": 38,
-      "11": 42,
-      "12": 40,
-      "13": 47,
-      "14": 38,
-      "15": 42,
-      "16": 35,
-      "17": 34,
-      "18": 21,
-      "19": 9,
-      "20": 8,
+      "7": 14,
+      "8": 11,
+      "9": 33,
+      "10": 52,
+      "11": 53,
+      "12": 51,
+      "13": 58,
+      "14": 54,
+      "15": 53,
+      "16": 46,
+      "17": 56,
+      "18": 33,
+      "19": 16,
+      "20": 10,
       "21": 0
     },
     "incump_dow": [
       {
         "dia": "Lunes",
-        "total": 1849,
-        "incump": 85,
-        "pct_cumpl": 95.4
+        "total": 2491,
+        "incump": 104,
+        "pct_cumpl": 95.8
       },
       {
         "dia": "Martes",
-        "total": 1705,
-        "incump": 53,
-        "pct_cumpl": 96.9
-      },
-      {
-        "dia": "Miércoles",
-        "total": 1732,
-        "incump": 56,
+        "total": 2315,
+        "incump": 75,
         "pct_cumpl": 96.8
       },
       {
+        "dia": "Miércoles",
+        "total": 2290,
+        "incump": 72,
+        "pct_cumpl": 96.9
+      },
+      {
         "dia": "Jueves",
-        "total": 1834,
-        "incump": 52,
-        "pct_cumpl": 97.2
+        "total": 2431,
+        "incump": 75,
+        "pct_cumpl": 96.9
       },
       {
         "dia": "Viernes",
-        "total": 1918,
-        "incump": 67,
-        "pct_cumpl": 96.5
+        "total": 2738,
+        "incump": 90,
+        "pct_cumpl": 96.7
       },
       {
         "dia": "Sábado",
-        "total": 1656,
-        "incump": 54,
-        "pct_cumpl": 96.7
+        "total": 2269,
+        "incump": 72,
+        "pct_cumpl": 96.8
       }
     ],
     "dist_retraso": [
       {
         "horas": 0,
-        "n": 288
+        "n": 383
       },
       {
         "horas": 1,
-        "n": 45
+        "n": 62
       },
       {
         "horas": 2,
-        "n": 19
+        "n": 26
       },
       {
         "horas": 3,
-        "n": 2
-      },
-      {
-        "horas": 4,
         "n": 3
       },
       {
+        "horas": 4,
+        "n": 5
+      },
+      {
         "horas": 5,
-        "n": 2
+        "n": 4
       },
       {
         "horas": 6,
@@ -3466,23 +4166,23 @@ window.DASHBOARD_DATA = {
       },
       {
         "horas": 12,
-        "n": 4
+        "n": 6
       },
       {
         "horas": 13,
-        "n": 3
-      },
-      {
-        "horas": 14,
         "n": 4
       },
       {
-        "horas": 15,
+        "horas": 14,
         "n": 5
       },
       {
+        "horas": 15,
+        "n": 7
+      },
+      {
         "horas": 16,
-        "n": 2
+        "n": 8
       },
       {
         "horas": 17,
@@ -3490,7 +4190,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "horas": 18,
-        "n": 3
+        "n": 5
       },
       {
         "horas": 19,
@@ -3498,7 +4198,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "horas": 20,
-        "n": 2
+        "n": 3
       },
       {
         "horas": 21,
@@ -3510,11 +4210,11 @@ window.DASHBOARD_DATA = {
       },
       {
         "horas": 23,
-        "n": 2
+        "n": 3
       }
     ],
-    "retraso_prom": 2.2,
-    "total_incump": 400
+    "retraso_prom": 2.3,
+    "total_incump": 540
   },
   "analisis_sem": {
     "18": {
@@ -13515,21 +14215,3902 @@ window.DASHBOARD_DATA = {
       ],
       "retraso_prom": 5.4,
       "total_incump": 40
+    },
+    "26": {
+      "incump_depto": [
+        {
+          "depto": "Resonancia Magnética",
+          "total": 248,
+          "incump": 14,
+          "pct_cumpl": 94.4,
+          "top_estudios": [
+            {
+              "estudio": "RM 1.5T - Columna - Lumbar",
+              "n": 3
+            },
+            {
+              "estudio": "RM 1.5T - Articulación - Rodilla",
+              "n": 3
+            },
+            {
+              "estudio": "RM 1.5T - Cráneo",
+              "n": 2
+            },
+            {
+              "estudio": "RM 3.0T Digital - Articulación - Temporomandibular, Cada",
+              "n": 1
+            },
+            {
+              "estudio": "RM 3.0T Digital - Cráneo",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Radiología",
+          "total": 290,
+          "incump": 12,
+          "pct_cumpl": 95.9,
+          "top_estudios": [
+            {
+              "estudio": "RX Columna Lumbar - 2P",
+              "n": 2
+            },
+            {
+              "estudio": "RX Tobillo - 3P",
+              "n": 1
+            },
+            {
+              "estudio": "RX Tobillo - 1P",
+              "n": 1
+            },
+            {
+              "estudio": "RX Columna Dorsal - 2P",
+              "n": 1
+            },
+            {
+              "estudio": "RX Columna Cervical - 2P",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Tomografía Axial Computada",
+          "total": 110,
+          "incump": 9,
+          "pct_cumpl": 91.8,
+          "top_estudios": [
+            {
+              "estudio": "TAC - 2R - Tórax y Abdomen [C]",
+              "n": 3
+            },
+            {
+              "estudio": "TAC - Abdomen - Total [C]",
+              "n": 3
+            },
+            {
+              "estudio": "TAC - Cráneo",
+              "n": 1
+            },
+            {
+              "estudio": "TAC - Pulmón en Alta Resolución [C]",
+              "n": 1
+            },
+            {
+              "estudio": "TAC - Vías Urinarias - UroTAC [C]",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Servicios Especiales",
+          "total": 236,
+          "incump": 8,
+          "pct_cumpl": 96.6,
+          "top_estudios": [
+            {
+              "estudio": "Evaluación Corporal y Nutricional",
+              "n": 6
+            },
+            {
+              "estudio": "Complemento - RM 3.0T Digital",
+              "n": 1
+            },
+            {
+              "estudio": "Evaluación Médico Internista (1 consulta)",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Ecosonografía",
+          "total": 335,
+          "incump": 7,
+          "pct_cumpl": 97.9,
+          "top_estudios": [
+            {
+              "estudio": "Eco de Abdomen - Pared Abdominal",
+              "n": 1
+            },
+            {
+              "estudio": "Eco de Mama",
+              "n": 1
+            },
+            {
+              "estudio": "Eco de Abdomen",
+              "n": 1
+            },
+            {
+              "estudio": "Eco de Próstata Transrectal",
+              "n": 1
+            },
+            {
+              "estudio": "Eco de Pelvis Transvaginal",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Densitometría",
+          "total": 74,
+          "incump": 3,
+          "pct_cumpl": 95.9,
+          "top_estudios": [
+            {
+              "estudio": "Densitometría de Cadera y Columna Lumbar",
+              "n": 3
+            }
+          ]
+        },
+        {
+          "depto": "Cardiología",
+          "total": 210,
+          "incump": 1,
+          "pct_cumpl": 99.5,
+          "top_estudios": [
+            {
+              "estudio": "Electrocardiograma",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Medicina Nuclear",
+          "total": 51,
+          "incump": 1,
+          "pct_cumpl": 98.0,
+          "top_estudios": [
+            {
+              "estudio": "Gammagrama Óseo",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Salud Visual",
+          "total": 106,
+          "incump": 1,
+          "pct_cumpl": 99.1,
+          "top_estudios": [
+            {
+              "estudio": "Agudeza Visual",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Bioimpedanciología",
+          "total": 28,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Eeg Y Mapeo Cerebral",
+          "total": 16,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Electromiografía Y Potenciales Evocados",
+          "total": 6,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Espirometría",
+          "total": 61,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Mamografía",
+          "total": 81,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Paquetes",
+          "total": 14,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Servicio Dental",
+          "total": 24,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        }
+      ],
+      "top_estudios_incump": [
+        {
+          "estudio": "Evaluación Corporal y Nutricional",
+          "n": 6
+        },
+        {
+          "estudio": "Densitometría de Cadera y Columna Lumbar",
+          "n": 3
+        },
+        {
+          "estudio": "RM 1.5T - Columna - Lumbar",
+          "n": 3
+        },
+        {
+          "estudio": "RM 1.5T - Articulación - Rodilla",
+          "n": 3
+        },
+        {
+          "estudio": "TAC - 2R - Tórax y Abdomen [C]",
+          "n": 3
+        },
+        {
+          "estudio": "TAC - Abdomen - Total [C]",
+          "n": 3
+        },
+        {
+          "estudio": "RX Columna Lumbar - 2P",
+          "n": 2
+        },
+        {
+          "estudio": "RM 1.5T - Cráneo",
+          "n": 2
+        },
+        {
+          "estudio": "Electrocardiograma",
+          "n": 1
+        },
+        {
+          "estudio": "Eco de Abdomen - Pared Abdominal",
+          "n": 1
+        }
+      ],
+      "calor_deptos": [
+        "Cardiología",
+        "Densitometría",
+        "Ecosonografía",
+        "Mamografía",
+        "Radiología",
+        "Resonancia Magnética",
+        "Tomografía Axial Computada"
+      ],
+      "calor_sucursales": [
+        "LM",
+        "AC",
+        "CH",
+        "GP",
+        "CM",
+        "MP",
+        "LA"
+      ],
+      "calor": {
+        "Cardiología": {
+          "LM": 98.5,
+          "AC": 100.0,
+          "CH": null,
+          "GP": null,
+          "CM": null,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Densitometría": {
+          "LM": 97.4,
+          "AC": 100.0,
+          "CH": 100.0,
+          "GP": null,
+          "CM": 88.2,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Ecosonografía": {
+          "LM": 99.2,
+          "AC": 94.6,
+          "CH": 100.0,
+          "GP": null,
+          "CM": 95.8,
+          "MP": 98.1,
+          "LA": null
+        },
+        "Mamografía": {
+          "LM": 100.0,
+          "AC": null,
+          "CH": 100.0,
+          "GP": null,
+          "CM": 100.0,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Radiología": {
+          "LM": 93.5,
+          "AC": 94.5,
+          "CH": null,
+          "GP": null,
+          "CM": null,
+          "MP": 100.0,
+          "LA": 50.0
+        },
+        "Resonancia Magnética": {
+          "LM": 96.0,
+          "AC": 97.3,
+          "CH": 87.5,
+          "GP": null,
+          "CM": null,
+          "MP": 100.0,
+          "LA": 0.0
+        },
+        "Tomografía Axial Computada": {
+          "LM": 96.3,
+          "AC": 78.6,
+          "CH": null,
+          "GP": null,
+          "CM": null,
+          "MP": null,
+          "LA": null
+        }
+      },
+      "tiempos_modal": {
+        "Cardiología": {
+          "gc_avg": 2.18,
+          "gf_avg": 3.37,
+          "n": 46
+        },
+        "Densitometría": {
+          "gc_avg": 1.5,
+          "gf_avg": 1.2,
+          "n": 22
+        },
+        "Ecosonografía": {
+          "gc_avg": 1.61,
+          "gf_avg": 1.38,
+          "n": 186
+        },
+        "Mamografía": {
+          "gc_avg": 1.12,
+          "gf_avg": 1.1,
+          "n": 55
+        },
+        "Radiología": {
+          "gc_avg": 1.21,
+          "gf_avg": 1.16,
+          "n": 157
+        },
+        "RM": {
+          "gc_avg": 2.2,
+          "gf_avg": 2.52,
+          "n": 90
+        },
+        "Tomografía": {
+          "gc_avg": 1.5,
+          "gf_avg": 1.46,
+          "n": 75
+        }
+      },
+      "usuarios_recibe": [
+        {
+          "usuario": "Mora Ponce Samanta Noemi",
+          "total": 489,
+          "incump": 11,
+          "pct_cumpl": 97.8,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 101
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 80
+            },
+            {
+              "depto": "Salud Visual",
+              "n": 63
+            }
+          ]
+        },
+        {
+          "usuario": "Cortés Vázquez Graciela",
+          "total": 322,
+          "incump": 2,
+          "pct_cumpl": 99.4,
+          "top_deptos": [
+            {
+              "depto": "Cardiología",
+              "n": 110
+            },
+            {
+              "depto": "Servicios Especiales",
+              "n": 66
+            },
+            {
+              "depto": "Espirometría",
+              "n": 40
+            }
+          ]
+        },
+        {
+          "usuario": "González Pérez Humberto",
+          "total": 294,
+          "incump": 3,
+          "pct_cumpl": 99.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 75
+            },
+            {
+              "depto": "Radiología",
+              "n": 74
+            },
+            {
+              "depto": "Servicios Especiales",
+              "n": 58
+            }
+          ]
+        },
+        {
+          "usuario": "Rios Meza Oswaldo Josue",
+          "total": 235,
+          "incump": 6,
+          "pct_cumpl": 97.4,
+          "top_deptos": [
+            {
+              "depto": "Medicina Nuclear",
+              "n": 43
+            },
+            {
+              "depto": "Salud Visual",
+              "n": 41
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 36
+            }
+          ]
+        },
+        {
+          "usuario": "Enriquez Velazquez Manuel",
+          "total": 124,
+          "incump": 10,
+          "pct_cumpl": 91.9,
+          "top_deptos": [
+            {
+              "depto": "Radiología",
+              "n": 54
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 34
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 23
+            }
+          ]
+        },
+        {
+          "usuario": "Gonzalez Medina Nestor Alan",
+          "total": 92,
+          "incump": 8,
+          "pct_cumpl": 91.3,
+          "top_deptos": [
+            {
+              "depto": "Radiología",
+              "n": 37
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 34
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 12
+            }
+          ]
+        },
+        {
+          "usuario": "Macías Rodríguez Karla Lizbet",
+          "total": 57,
+          "incump": 1,
+          "pct_cumpl": 98.2,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 23
+            },
+            {
+              "depto": "Mamografía",
+              "n": 21
+            },
+            {
+              "depto": "Densitometría",
+              "n": 11
+            }
+          ]
+        },
+        {
+          "usuario": "Ceballos Romero Casandra",
+          "total": 47,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 47
+            }
+          ]
+        },
+        {
+          "usuario": "Valdez Aguilar Alberto de Jesús",
+          "total": 46,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 46
+            }
+          ]
+        },
+        {
+          "usuario": "Tabares Martínez Hugo",
+          "total": 37,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Radiología",
+              "n": 11
+            },
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 10
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 8
+            }
+          ]
+        },
+        {
+          "usuario": "Chavez Jimenez America",
+          "total": 37,
+          "incump": 2,
+          "pct_cumpl": 94.6,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 20
+            },
+            {
+              "depto": "Mamografía",
+              "n": 8
+            },
+            {
+              "depto": "Densitometría",
+              "n": 5
+            }
+          ]
+        },
+        {
+          "usuario": "Contreras Sánchez Janette",
+          "total": 31,
+          "incump": 2,
+          "pct_cumpl": 93.5,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 19
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 12
+            }
+          ]
+        },
+        {
+          "usuario": "Ponce Sanchez Brayaan Yahir",
+          "total": 17,
+          "incump": 4,
+          "pct_cumpl": 76.5,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 17
+            }
+          ]
+        },
+        {
+          "usuario": "Garcia Hernandez Abimael",
+          "total": 13,
+          "incump": 2,
+          "pct_cumpl": 84.6,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 5
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 3
+            },
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Anaya Constante Monica",
+          "total": 9,
+          "incump": 1,
+          "pct_cumpl": 88.9,
+          "top_deptos": [
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 6
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 1
+            },
+            {
+              "depto": "Mamografía",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "García Araiza Jaime Damián",
+          "total": 8,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 6
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Martinez Andrade Sandra",
+          "total": 8,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Mamografía",
+              "n": 4
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 2
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Estrada Valle Gloria Itzel",
+          "total": 7,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 4
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 3
+            }
+          ]
+        },
+        {
+          "usuario": "Garcia Godinez Laura Matilde",
+          "total": 4,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 2
+            },
+            {
+              "depto": "Densitometría",
+              "n": 1
+            },
+            {
+              "depto": "Mamografía",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Angel Guzman Yadyra Jannet",
+          "total": 4,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 3
+            },
+            {
+              "depto": "Densitometría",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Contreras Castro Alexis",
+          "total": 4,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 3
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Ochoa Roman Ana Lidia",
+          "total": 4,
+          "incump": 4,
+          "pct_cumpl": 0.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 4
+            }
+          ]
+        },
+        {
+          "usuario": "Gallegos Espinoza Mayra",
+          "total": 1,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "dist_af": [
+        {
+          "hora": 0,
+          "n": 35
+        },
+        {
+          "hora": 1,
+          "n": 7
+        },
+        {
+          "hora": 2,
+          "n": 2
+        },
+        {
+          "hora": 3,
+          "n": 1
+        },
+        {
+          "hora": 4,
+          "n": 1
+        },
+        {
+          "hora": 5,
+          "n": 1
+        },
+        {
+          "hora": 6,
+          "n": 0
+        },
+        {
+          "hora": 7,
+          "n": 0
+        },
+        {
+          "hora": 8,
+          "n": 0
+        },
+        {
+          "hora": 9,
+          "n": 0
+        },
+        {
+          "hora": 10,
+          "n": 0
+        },
+        {
+          "hora": 11,
+          "n": 0
+        },
+        {
+          "hora": 12,
+          "n": 2
+        },
+        {
+          "hora": 13,
+          "n": 0
+        },
+        {
+          "hora": 14,
+          "n": 1
+        },
+        {
+          "hora": 15,
+          "n": 0
+        },
+        {
+          "hora": 16,
+          "n": 3
+        },
+        {
+          "hora": 17,
+          "n": 0
+        },
+        {
+          "hora": 18,
+          "n": 2
+        },
+        {
+          "hora": 19,
+          "n": 0
+        },
+        {
+          "hora": 20,
+          "n": 1
+        },
+        {
+          "hora": 21,
+          "n": 0
+        },
+        {
+          "hora": 22,
+          "n": 0
+        },
+        {
+          "hora": 23,
+          "n": 0
+        }
+      ],
+      "calor_hora": {
+        "Cardiología": {
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Densitometría": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 1,
+          "12": 1,
+          "13": 1,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Ecosonografía": {
+          "7": 0,
+          "8": 1,
+          "9": 4,
+          "10": 1,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 1,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Medicina Nuclear": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 1,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Radiología": {
+          "7": 0,
+          "8": 3,
+          "9": 2,
+          "10": 0,
+          "11": 0,
+          "12": 1,
+          "13": 0,
+          "14": 2,
+          "15": 4,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Resonancia Magnética": {
+          "7": 0,
+          "8": 0,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 4,
+          "13": 0,
+          "14": 1,
+          "15": 2,
+          "16": 0,
+          "17": 1,
+          "18": 3,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Salud Visual": {
+          "7": 0,
+          "8": 0,
+          "9": 1,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Servicios Especiales": {
+          "7": 0,
+          "8": 2,
+          "9": 3,
+          "10": 0,
+          "11": 0,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Tomografía Axial Computada": {
+          "7": 0,
+          "8": 2,
+          "9": 1,
+          "10": 1,
+          "11": 2,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 1,
+          "16": 0,
+          "17": 0,
+          "18": 2,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        }
+      },
+      "calor_hora_total": {
+        "7": 0,
+        "8": 9,
+        "9": 12,
+        "10": 3,
+        "11": 5,
+        "12": 7,
+        "13": 2,
+        "14": 4,
+        "15": 7,
+        "16": 1,
+        "17": 1,
+        "18": 5,
+        "19": 0,
+        "20": 0,
+        "21": 0
+      },
+      "calor_hora_deptos": [
+        "Cardiología",
+        "Densitometría",
+        "Ecosonografía",
+        "Medicina Nuclear",
+        "Radiología",
+        "Resonancia Magnética",
+        "Salud Visual",
+        "Servicios Especiales",
+        "Tomografía Axial Computada"
+      ],
+      "calor_horas": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "calor_entrega": {
+        "Cardiología": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 1,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Densitometría": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 1,
+          "14": 0,
+          "15": 1,
+          "16": 0,
+          "17": 1,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Ecosonografía": {
+          "7": 0,
+          "8": 2,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 0,
+          "13": 1,
+          "14": 1,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Medicina Nuclear": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 1,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Radiología": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1,
+          "11": 4,
+          "12": 0,
+          "13": 0,
+          "14": 1,
+          "15": 0,
+          "16": 2,
+          "17": 4,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Resonancia Magnética": {
+          "7": 1,
+          "8": 0,
+          "9": 0,
+          "10": 3,
+          "11": 0,
+          "12": 2,
+          "13": 0,
+          "14": 0,
+          "15": 2,
+          "16": 1,
+          "17": 0,
+          "18": 4,
+          "19": 1,
+          "20": 0,
+          "21": 0
+        },
+        "Salud Visual": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 1,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Servicios Especiales": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 3,
+          "13": 0,
+          "14": 2,
+          "15": 0,
+          "16": 2,
+          "17": 0,
+          "18": 1,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Tomografía Axial Computada": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 2,
+          "11": 1,
+          "12": 1,
+          "13": 0,
+          "14": 1,
+          "15": 0,
+          "16": 1,
+          "17": 1,
+          "18": 1,
+          "19": 0,
+          "20": 1,
+          "21": 0
+        }
+      },
+      "calor_entrega_total": {
+        "7": 1,
+        "8": 2,
+        "9": 1,
+        "10": 7,
+        "11": 6,
+        "12": 7,
+        "13": 3,
+        "14": 6,
+        "15": 3,
+        "16": 6,
+        "17": 6,
+        "18": 6,
+        "19": 1,
+        "20": 1,
+        "21": 0
+      },
+      "incump_dow": [
+        {
+          "dia": "Lunes",
+          "total": 247,
+          "incump": 8,
+          "pct_cumpl": 96.8
+        },
+        {
+          "dia": "Martes",
+          "total": 223,
+          "incump": 10,
+          "pct_cumpl": 95.5
+        },
+        {
+          "dia": "Miércoles",
+          "total": 194,
+          "incump": 6,
+          "pct_cumpl": 96.9
+        },
+        {
+          "dia": "Jueves",
+          "total": 189,
+          "incump": 5,
+          "pct_cumpl": 97.4
+        },
+        {
+          "dia": "Viernes",
+          "total": 290,
+          "incump": 8,
+          "pct_cumpl": 97.2
+        },
+        {
+          "dia": "Sábado",
+          "total": 170,
+          "incump": 8,
+          "pct_cumpl": 95.3
+        }
+      ],
+      "dist_retraso": [
+        {
+          "horas": 0,
+          "n": 35
+        },
+        {
+          "horas": 1,
+          "n": 7
+        },
+        {
+          "horas": 2,
+          "n": 2
+        },
+        {
+          "horas": 3,
+          "n": 1
+        },
+        {
+          "horas": 4,
+          "n": 1
+        },
+        {
+          "horas": 5,
+          "n": 1
+        },
+        {
+          "horas": 12,
+          "n": 2
+        },
+        {
+          "horas": 14,
+          "n": 1
+        },
+        {
+          "horas": 16,
+          "n": 3
+        },
+        {
+          "horas": 18,
+          "n": 2
+        },
+        {
+          "horas": 20,
+          "n": 1
+        }
+      ],
+      "retraso_prom": 3.4,
+      "total_incump": 56
+    },
+    "27": {
+      "incump_depto": [
+        {
+          "depto": "Radiología",
+          "total": 313,
+          "incump": 9,
+          "pct_cumpl": 97.1,
+          "top_estudios": [
+            {
+              "estudio": "RX Columna Lumbar - 2P",
+              "n": 1
+            },
+            {
+              "estudio": "RX Coxis - 2P",
+              "n": 1
+            },
+            {
+              "estudio": "RX Tórax - 1P",
+              "n": 1
+            },
+            {
+              "estudio": "RX Rodilla - 2P",
+              "n": 1
+            },
+            {
+              "estudio": "RX Pies Comparativos - 1P",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Tomografía Axial Computada",
+          "total": 159,
+          "incump": 6,
+          "pct_cumpl": 96.2,
+          "top_estudios": [
+            {
+              "estudio": "TAC - Abdomen - Total [C]",
+              "n": 3
+            },
+            {
+              "estudio": "TAC - 2R - Tórax y Abdomen [C]",
+              "n": 2
+            },
+            {
+              "estudio": "TAC - Tórax (Pulmonar o Mediastino) [C]",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Resonancia Magnética",
+          "total": 195,
+          "incump": 4,
+          "pct_cumpl": 97.9,
+          "top_estudios": [
+            {
+              "estudio": "RM 3.0T Digital - Cráneo",
+              "n": 1
+            },
+            {
+              "estudio": "RM 3.0T Digital - Articulación - Rodilla",
+              "n": 1
+            },
+            {
+              "estudio": "RM 3.0T Digital - Articulación - Rodilla con Cartilograma",
+              "n": 1
+            },
+            {
+              "estudio": "RM 1.5T - Columna - Lumbar",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Cardiología",
+          "total": 226,
+          "incump": 2,
+          "pct_cumpl": 99.1,
+          "top_estudios": [
+            {
+              "estudio": "Electrocardiograma",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "depto": "Densitometría",
+          "total": 74,
+          "incump": 2,
+          "pct_cumpl": 97.3,
+          "top_estudios": [
+            {
+              "estudio": "Densitometría de Cadera y Columna Lumbar",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "depto": "Ecosonografía",
+          "total": 305,
+          "incump": 2,
+          "pct_cumpl": 99.3,
+          "top_estudios": [
+            {
+              "estudio": "Eco de Mama",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "depto": "Mamografía",
+          "total": 78,
+          "incump": 2,
+          "pct_cumpl": 97.4,
+          "top_estudios": [
+            {
+              "estudio": "Mamografía - Bilateral con Tomosíntesis",
+              "n": 1
+            },
+            {
+              "estudio": "Mamografía - Bilateral",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Servicios Especiales",
+          "total": 241,
+          "incump": 2,
+          "pct_cumpl": 99.2,
+          "top_estudios": [
+            {
+              "estudio": "Evaluación Corporal y Nutricional",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "depto": "Bioimpedanciología",
+          "total": 31,
+          "incump": 1,
+          "pct_cumpl": 96.8,
+          "top_estudios": [
+            {
+              "estudio": "Análisis de Composición Corporal",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Espirometría",
+          "total": 57,
+          "incump": 1,
+          "pct_cumpl": 98.2,
+          "top_estudios": [
+            {
+              "estudio": "Espirometría con Broncodilatador",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Eeg Y Mapeo Cerebral",
+          "total": 25,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Electromiografía Y Potenciales Evocados",
+          "total": 7,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Medicina Nuclear",
+          "total": 28,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Paquetes",
+          "total": 15,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Salud Visual",
+          "total": 89,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Servicio Dental",
+          "total": 29,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        }
+      ],
+      "top_estudios_incump": [
+        {
+          "estudio": "TAC - Abdomen - Total [C]",
+          "n": 3
+        },
+        {
+          "estudio": "Electrocardiograma",
+          "n": 2
+        },
+        {
+          "estudio": "Densitometría de Cadera y Columna Lumbar",
+          "n": 2
+        },
+        {
+          "estudio": "Eco de Mama",
+          "n": 2
+        },
+        {
+          "estudio": "Evaluación Corporal y Nutricional",
+          "n": 2
+        },
+        {
+          "estudio": "TAC - 2R - Tórax y Abdomen [C]",
+          "n": 2
+        },
+        {
+          "estudio": "Análisis de Composición Corporal",
+          "n": 1
+        },
+        {
+          "estudio": "Espirometría con Broncodilatador",
+          "n": 1
+        },
+        {
+          "estudio": "Mamografía - Bilateral con Tomosíntesis",
+          "n": 1
+        },
+        {
+          "estudio": "Mamografía - Bilateral",
+          "n": 1
+        }
+      ],
+      "calor_deptos": [
+        "Cardiología",
+        "Densitometría",
+        "Ecosonografía",
+        "Mamografía",
+        "Radiología",
+        "Resonancia Magnética",
+        "Tomografía Axial Computada"
+      ],
+      "calor_sucursales": [
+        "LM",
+        "AC",
+        "CH",
+        "GP",
+        "CM",
+        "MP",
+        "LA"
+      ],
+      "calor": {
+        "Cardiología": {
+          "LM": 97.5,
+          "AC": 100.0,
+          "CH": null,
+          "GP": null,
+          "CM": 100.0,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Densitometría": {
+          "LM": 97.6,
+          "AC": 50.0,
+          "CH": null,
+          "GP": null,
+          "CM": 100.0,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Ecosonografía": {
+          "LM": 99.1,
+          "AC": 100.0,
+          "CH": 100.0,
+          "GP": null,
+          "CM": 97.8,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Mamografía": {
+          "LM": 96.6,
+          "AC": null,
+          "CH": null,
+          "GP": null,
+          "CM": 96.7,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Radiología": {
+          "LM": 93.1,
+          "AC": 96.2,
+          "CH": null,
+          "GP": null,
+          "CM": 100.0,
+          "MP": 100.0,
+          "LA": 100.0
+        },
+        "Resonancia Magnética": {
+          "LM": 98.2,
+          "AC": 98.2,
+          "CH": 96.7,
+          "GP": null,
+          "CM": 100.0,
+          "MP": null,
+          "LA": null
+        },
+        "Tomografía Axial Computada": {
+          "LM": 95.8,
+          "AC": 97.3,
+          "CH": null,
+          "GP": null,
+          "CM": null,
+          "MP": null,
+          "LA": 100.0
+        }
+      },
+      "tiempos_modal": {
+        "Cardiología": {
+          "gc_avg": 3.33,
+          "gf_avg": 3.49,
+          "n": 55
+        },
+        "Densitometría": {
+          "gc_avg": 1.25,
+          "gf_avg": 1.25,
+          "n": 20
+        },
+        "Ecosonografía": {
+          "gc_avg": 1.36,
+          "gf_avg": 1.26,
+          "n": 147
+        },
+        "Mamografía": {
+          "gc_avg": 1.0,
+          "gf_avg": 1.05,
+          "n": 48
+        },
+        "Radiología": {
+          "gc_avg": 1.19,
+          "gf_avg": 1.27,
+          "n": 137
+        },
+        "RM": {
+          "gc_avg": 1.74,
+          "gf_avg": 1.92,
+          "n": 58
+        },
+        "Tomografía": {
+          "gc_avg": 1.08,
+          "gf_avg": 1.18,
+          "n": 80
+        }
+      },
+      "usuarios_recibe": [
+        {
+          "usuario": "Mora Ponce Samanta Noemi",
+          "total": 493,
+          "incump": 4,
+          "pct_cumpl": 99.2,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 83
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 80
+            },
+            {
+              "depto": "Cardiología",
+              "n": 69
+            }
+          ]
+        },
+        {
+          "usuario": "González Pérez Humberto",
+          "total": 354,
+          "incump": 2,
+          "pct_cumpl": 99.4,
+          "top_deptos": [
+            {
+              "depto": "Radiología",
+              "n": 83
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 82
+            },
+            {
+              "depto": "Servicios Especiales",
+              "n": 68
+            }
+          ]
+        },
+        {
+          "usuario": "Cortés Vázquez Graciela",
+          "total": 339,
+          "incump": 1,
+          "pct_cumpl": 99.7,
+          "top_deptos": [
+            {
+              "depto": "Cardiología",
+              "n": 111
+            },
+            {
+              "depto": "Servicios Especiales",
+              "n": 58
+            },
+            {
+              "depto": "Radiología",
+              "n": 51
+            }
+          ]
+        },
+        {
+          "usuario": "Rios Meza Oswaldo Josue",
+          "total": 187,
+          "incump": 8,
+          "pct_cumpl": 95.7,
+          "top_deptos": [
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 39
+            },
+            {
+              "depto": "Medicina Nuclear",
+              "n": 27
+            },
+            {
+              "depto": "Eeg Y Mapeo Cerebral",
+              "n": 25
+            }
+          ]
+        },
+        {
+          "usuario": "Enriquez Velazquez Manuel",
+          "total": 135,
+          "incump": 6,
+          "pct_cumpl": 95.6,
+          "top_deptos": [
+            {
+              "depto": "Radiología",
+              "n": 65
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 31
+            },
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 28
+            }
+          ]
+        },
+        {
+          "usuario": "Gonzalez Medina Nestor Alan",
+          "total": 74,
+          "incump": 1,
+          "pct_cumpl": 98.6,
+          "top_deptos": [
+            {
+              "depto": "Radiología",
+              "n": 41
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 22
+            },
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 9
+            }
+          ]
+        },
+        {
+          "usuario": "Macías Rodríguez Karla Lizbet",
+          "total": 58,
+          "incump": 2,
+          "pct_cumpl": 96.6,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 27
+            },
+            {
+              "depto": "Mamografía",
+              "n": 19
+            },
+            {
+              "depto": "Densitometría",
+              "n": 6
+            }
+          ]
+        },
+        {
+          "usuario": "Valdez Aguilar Alberto de Jesús",
+          "total": 54,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 54
+            }
+          ]
+        },
+        {
+          "usuario": "Ceballos Romero Casandra",
+          "total": 51,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 51
+            }
+          ]
+        },
+        {
+          "usuario": "Contreras Sánchez Janette",
+          "total": 27,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 17
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 10
+            }
+          ]
+        },
+        {
+          "usuario": "Tabares Martínez Hugo",
+          "total": 20,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 6
+            },
+            {
+              "depto": "Densitometría",
+              "n": 5
+            },
+            {
+              "depto": "Mamografía",
+              "n": 3
+            }
+          ]
+        },
+        {
+          "usuario": "Chavez Jimenez America",
+          "total": 19,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 7
+            },
+            {
+              "depto": "Mamografía",
+              "n": 6
+            },
+            {
+              "depto": "Densitometría",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Anaya Constante Monica",
+          "total": 17,
+          "incump": 2,
+          "pct_cumpl": 88.2,
+          "top_deptos": [
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 15
+            },
+            {
+              "depto": "Cardiología",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Angel Guzman Yadyra Jannet",
+          "total": 11,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 10
+            },
+            {
+              "depto": "Mamografía",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Ponce Sanchez Brayaan Yahir",
+          "total": 10,
+          "incump": 1,
+          "pct_cumpl": 90.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 9
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Martinez Andrade Sandra",
+          "total": 8,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Mamografía",
+              "n": 6
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Garcia Hernandez Abimael",
+          "total": 6,
+          "incump": 2,
+          "pct_cumpl": 66.7,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 2
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 2
+            },
+            {
+              "depto": "Mamografía",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Contreras Castro Alexis",
+          "total": 3,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 2
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Garcia Godinez Laura Matilde",
+          "total": 2,
+          "incump": 2,
+          "pct_cumpl": 0.0,
+          "top_deptos": [
+            {
+              "depto": "Radiología",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Gallegos Espinoza Mayra",
+          "total": 2,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "García Araiza Jaime Damián",
+          "total": 1,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Estrada Valle Gloria Itzel",
+          "total": 1,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "dist_af": [
+        {
+          "hora": 0,
+          "n": 23
+        },
+        {
+          "hora": 1,
+          "n": 2
+        },
+        {
+          "hora": 2,
+          "n": 1
+        },
+        {
+          "hora": 3,
+          "n": 0
+        },
+        {
+          "hora": 4,
+          "n": 0
+        },
+        {
+          "hora": 5,
+          "n": 1
+        },
+        {
+          "hora": 6,
+          "n": 0
+        },
+        {
+          "hora": 7,
+          "n": 0
+        },
+        {
+          "hora": 8,
+          "n": 0
+        },
+        {
+          "hora": 9,
+          "n": 0
+        },
+        {
+          "hora": 10,
+          "n": 0
+        },
+        {
+          "hora": 11,
+          "n": 0
+        },
+        {
+          "hora": 12,
+          "n": 0
+        },
+        {
+          "hora": 13,
+          "n": 1
+        },
+        {
+          "hora": 14,
+          "n": 0
+        },
+        {
+          "hora": 15,
+          "n": 0
+        },
+        {
+          "hora": 16,
+          "n": 2
+        },
+        {
+          "hora": 17,
+          "n": 0
+        },
+        {
+          "hora": 18,
+          "n": 0
+        },
+        {
+          "hora": 19,
+          "n": 0
+        },
+        {
+          "hora": 20,
+          "n": 0
+        },
+        {
+          "hora": 21,
+          "n": 0
+        },
+        {
+          "hora": 22,
+          "n": 0
+        },
+        {
+          "hora": 23,
+          "n": 1
+        }
+      ],
+      "calor_hora": {
+        "Bioimpedanciología": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 1,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Cardiología": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 2,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Densitometría": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 1,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 1,
+          "20": 0,
+          "21": 0
+        },
+        "Ecosonografía": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 1,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 1,
+          "20": 0,
+          "21": 0
+        },
+        "Espirometría": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 1,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Mamografía": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 1,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 1,
+          "20": 0,
+          "21": 0
+        },
+        "Radiología": {
+          "7": 0,
+          "8": 0,
+          "9": 1,
+          "10": 2,
+          "11": 0,
+          "12": 0,
+          "13": 1,
+          "14": 3,
+          "15": 2,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Resonancia Magnética": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 2,
+          "19": 2,
+          "20": 0,
+          "21": 0
+        },
+        "Servicios Especiales": {
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 1,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Tomografía Axial Computada": {
+          "7": 0,
+          "8": 1,
+          "9": 1,
+          "10": 0,
+          "11": 3,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 1,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        }
+      },
+      "calor_hora_total": {
+        "7": 0,
+        "8": 2,
+        "9": 2,
+        "10": 3,
+        "11": 5,
+        "12": 1,
+        "13": 2,
+        "14": 5,
+        "15": 3,
+        "16": 0,
+        "17": 0,
+        "18": 3,
+        "19": 5,
+        "20": 0,
+        "21": 0
+      },
+      "calor_hora_deptos": [
+        "Bioimpedanciología",
+        "Cardiología",
+        "Densitometría",
+        "Ecosonografía",
+        "Espirometría",
+        "Mamografía",
+        "Radiología",
+        "Resonancia Magnética",
+        "Servicios Especiales",
+        "Tomografía Axial Computada"
+      ],
+      "calor_horas": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "calor_entrega": {
+        "Bioimpedanciología": {
+          "7": 1,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Cardiología": {
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 0,
+          "11": 1,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Densitometría": {
+          "7": 0,
+          "8": 0,
+          "9": 1,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 1,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Ecosonografía": {
+          "7": 0,
+          "8": 0,
+          "9": 2,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Espirometría": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 1,
+          "20": 0,
+          "21": 0
+        },
+        "Mamografía": {
+          "7": 0,
+          "8": 0,
+          "9": 2,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Radiología": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1,
+          "11": 0,
+          "12": 1,
+          "13": 2,
+          "14": 0,
+          "15": 2,
+          "16": 0,
+          "17": 3,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Resonancia Magnética": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 1,
+          "17": 1,
+          "18": 1,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Servicios Especiales": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 1,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 1,
+          "20": 0,
+          "21": 0
+        },
+        "Tomografía Axial Computada": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 2,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 1,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 2,
+          "20": 1,
+          "21": 0
+        }
+      },
+      "calor_entrega_total": {
+        "7": 1,
+        "8": 1,
+        "9": 5,
+        "10": 4,
+        "11": 1,
+        "12": 1,
+        "13": 2,
+        "14": 1,
+        "15": 3,
+        "16": 2,
+        "17": 4,
+        "18": 1,
+        "19": 4,
+        "20": 1,
+        "21": 0
+      },
+      "incump_dow": [
+        {
+          "dia": "Lunes",
+          "total": 225,
+          "incump": 6,
+          "pct_cumpl": 97.3
+        },
+        {
+          "dia": "Martes",
+          "total": 209,
+          "incump": 3,
+          "pct_cumpl": 98.6
+        },
+        {
+          "dia": "Miércoles",
+          "total": 179,
+          "incump": 2,
+          "pct_cumpl": 98.9
+        },
+        {
+          "dia": "Jueves",
+          "total": 208,
+          "incump": 4,
+          "pct_cumpl": 98.1
+        },
+        {
+          "dia": "Viernes",
+          "total": 272,
+          "incump": 6,
+          "pct_cumpl": 97.8
+        },
+        {
+          "dia": "Sábado",
+          "total": 223,
+          "incump": 4,
+          "pct_cumpl": 98.2
+        }
+      ],
+      "dist_retraso": [
+        {
+          "horas": 0,
+          "n": 23
+        },
+        {
+          "horas": 1,
+          "n": 2
+        },
+        {
+          "horas": 2,
+          "n": 1
+        },
+        {
+          "horas": 5,
+          "n": 1
+        },
+        {
+          "horas": 13,
+          "n": 1
+        },
+        {
+          "horas": 16,
+          "n": 2
+        },
+        {
+          "horas": 23,
+          "n": 1
+        }
+      ],
+      "retraso_prom": 2.9,
+      "total_incump": 31
+    },
+    "28": {
+      "incump_depto": [
+        {
+          "depto": "Radiología",
+          "total": 256,
+          "incump": 25,
+          "pct_cumpl": 90.2,
+          "top_estudios": [
+            {
+              "estudio": "RX Rodilla - 2P",
+              "n": 4
+            },
+            {
+              "estudio": "RX Columna Lumbar - 2P",
+              "n": 2
+            },
+            {
+              "estudio": "RX Mano - 1P",
+              "n": 2
+            },
+            {
+              "estudio": "RX Dedo(s) - 1P (1, 2, 3 P)",
+              "n": 2
+            },
+            {
+              "estudio": "RX Cráneo - 1P",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Tomografía Axial Computada",
+          "total": 124,
+          "incump": 13,
+          "pct_cumpl": 89.5,
+          "top_estudios": [
+            {
+              "estudio": "TAC - Abdomen - Total [C]",
+              "n": 3
+            },
+            {
+              "estudio": "TAC - Vías Urinarias - UroTAC [C]",
+              "n": 2
+            },
+            {
+              "estudio": "TAC - Cráneo",
+              "n": 2
+            },
+            {
+              "estudio": "TAC - Articulación Rodilla",
+              "n": 1
+            },
+            {
+              "estudio": "TAC - Renal para Donador [C]",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Resonancia Magnética",
+          "total": 195,
+          "incump": 7,
+          "pct_cumpl": 96.4,
+          "top_estudios": [
+            {
+              "estudio": "RM 3.0T Digital - Cráneo",
+              "n": 2
+            },
+            {
+              "estudio": "E - RM 3.0T Digital - Próstata Multiparamétrica [C]",
+              "n": 1
+            },
+            {
+              "estudio": "RM 1.5T - Cráneo",
+              "n": 1
+            },
+            {
+              "estudio": "RM 3.0T Digital - Columna - Lumbar",
+              "n": 1
+            },
+            {
+              "estudio": "RM 1.5T - Articulación - Codo",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Densitometría",
+          "total": 75,
+          "incump": 4,
+          "pct_cumpl": 94.7,
+          "top_estudios": [
+            {
+              "estudio": "Densitometría de Cadera y Columna Lumbar",
+              "n": 4
+            }
+          ]
+        },
+        {
+          "depto": "Mamografía",
+          "total": 88,
+          "incump": 2,
+          "pct_cumpl": 97.7,
+          "top_estudios": [
+            {
+              "estudio": "Mamografía - Bilateral con Tomosíntesis",
+              "n": 1
+            },
+            {
+              "estudio": "Mamografía - Bilateral",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Servicios Especiales",
+          "total": 250,
+          "incump": 2,
+          "pct_cumpl": 99.2,
+          "top_estudios": [
+            {
+              "estudio": "Evaluación Médico Internista (2 consultas)",
+              "n": 1
+            },
+            {
+              "estudio": "Evaluación Médico Internista (1 consulta)",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "depto": "Bioimpedanciología",
+          "total": 19,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Cardiología",
+          "total": 174,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Chequeos Médicos",
+          "total": 1,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Ecosonografía",
+          "total": 319,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Eeg Y Mapeo Cerebral",
+          "total": 20,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Electromiografía Y Potenciales Evocados",
+          "total": 13,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Espirometría",
+          "total": 70,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Medicina Nuclear",
+          "total": 38,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Paquetes",
+          "total": 7,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Salud Visual",
+          "total": 121,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        },
+        {
+          "depto": "Servicio Dental",
+          "total": 17,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_estudios": []
+        }
+      ],
+      "top_estudios_incump": [
+        {
+          "estudio": "Densitometría de Cadera y Columna Lumbar",
+          "n": 4
+        },
+        {
+          "estudio": "RX Rodilla - 2P",
+          "n": 4
+        },
+        {
+          "estudio": "TAC - Abdomen - Total [C]",
+          "n": 3
+        },
+        {
+          "estudio": "RX Columna Lumbar - 2P",
+          "n": 2
+        },
+        {
+          "estudio": "RX Mano - 1P",
+          "n": 2
+        },
+        {
+          "estudio": "RX Dedo(s) - 1P (1, 2, 3 P)",
+          "n": 2
+        },
+        {
+          "estudio": "RM 3.0T Digital - Cráneo",
+          "n": 2
+        },
+        {
+          "estudio": "TAC - Vías Urinarias - UroTAC [C]",
+          "n": 2
+        },
+        {
+          "estudio": "TAC - Cráneo",
+          "n": 2
+        },
+        {
+          "estudio": "Mamografía - Bilateral con Tomosíntesis",
+          "n": 1
+        }
+      ],
+      "calor_deptos": [
+        "Cardiología",
+        "Densitometría",
+        "Ecosonografía",
+        "Mamografía",
+        "Radiología",
+        "Resonancia Magnética",
+        "Tomografía Axial Computada"
+      ],
+      "calor_sucursales": [
+        "LM",
+        "AC",
+        "CH",
+        "GP",
+        "CM",
+        "MP",
+        "LA"
+      ],
+      "calor": {
+        "Cardiología": {
+          "LM": 100.0,
+          "AC": 100.0,
+          "CH": null,
+          "GP": null,
+          "CM": null,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Densitometría": {
+          "LM": 95.7,
+          "AC": 100.0,
+          "CH": null,
+          "GP": null,
+          "CM": 88.2,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Ecosonografía": {
+          "LM": 100.0,
+          "AC": 100.0,
+          "CH": 100.0,
+          "GP": 100.0,
+          "CM": 100.0,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Mamografía": {
+          "LM": 100.0,
+          "AC": 100.0,
+          "CH": null,
+          "GP": null,
+          "CM": 95.6,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Radiología": {
+          "LM": 82.0,
+          "AC": 85.7,
+          "CH": null,
+          "GP": null,
+          "CM": 100.0,
+          "MP": 100.0,
+          "LA": null
+        },
+        "Resonancia Magnética": {
+          "LM": 96.3,
+          "AC": 96.5,
+          "CH": 96.0,
+          "GP": null,
+          "CM": null,
+          "MP": 100.0,
+          "LA": 100.0
+        },
+        "Tomografía Axial Computada": {
+          "LM": 94.7,
+          "AC": 71.4,
+          "CH": null,
+          "GP": null,
+          "CM": 100.0,
+          "MP": null,
+          "LA": null
+        }
+      },
+      "tiempos_modal": {
+        "Cardiología": {
+          "gc_avg": 1.64,
+          "gf_avg": 2.59,
+          "n": 18
+        },
+        "Densitometría": {
+          "gc_avg": 1.35,
+          "gf_avg": 1.33,
+          "n": 31
+        },
+        "Ecosonografía": {
+          "gc_avg": 1.23,
+          "gf_avg": 1.24,
+          "n": 182
+        },
+        "Mamografía": {
+          "gc_avg": 1.29,
+          "gf_avg": 1.32,
+          "n": 68
+        },
+        "Radiología": {
+          "gc_avg": 1.5,
+          "gf_avg": 1.46,
+          "n": 132
+        },
+        "RM": {
+          "gc_avg": 2.38,
+          "gf_avg": 2.68,
+          "n": 43
+        },
+        "Tomografía": {
+          "gc_avg": 1.64,
+          "gf_avg": 1.71,
+          "n": 83
+        }
+      },
+      "usuarios_recibe": [
+        {
+          "usuario": "Mora Ponce Samanta Noemi",
+          "total": 385,
+          "incump": 9,
+          "pct_cumpl": 97.7,
+          "top_deptos": [
+            {
+              "depto": "Salud Visual",
+              "n": 70
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 68
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 68
+            }
+          ]
+        },
+        {
+          "usuario": "Cortés Vázquez Graciela",
+          "total": 335,
+          "incump": 1,
+          "pct_cumpl": 99.7,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 70
+            },
+            {
+              "depto": "Cardiología",
+              "n": 69
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 59
+            }
+          ]
+        },
+        {
+          "usuario": "Rios Meza Oswaldo Josue",
+          "total": 260,
+          "incump": 14,
+          "pct_cumpl": 94.6,
+          "top_deptos": [
+            {
+              "depto": "Salud Visual",
+              "n": 45
+            },
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 40
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 35
+            }
+          ]
+        },
+        {
+          "usuario": "González Pérez Humberto",
+          "total": 253,
+          "incump": 1,
+          "pct_cumpl": 99.6,
+          "top_deptos": [
+            {
+              "depto": "Cardiología",
+              "n": 77
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 51
+            },
+            {
+              "depto": "Radiología",
+              "n": 43
+            }
+          ]
+        },
+        {
+          "usuario": "Enriquez Velazquez Manuel",
+          "total": 87,
+          "incump": 1,
+          "pct_cumpl": 98.9,
+          "top_deptos": [
+            {
+              "depto": "Radiología",
+              "n": 29
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 25
+            },
+            {
+              "depto": "Resonancia Magnética",
+              "n": 18
+            }
+          ]
+        },
+        {
+          "usuario": "Macías Rodríguez Karla Lizbet",
+          "total": 75,
+          "incump": 2,
+          "pct_cumpl": 97.3,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 34
+            },
+            {
+              "depto": "Mamografía",
+              "n": 23
+            },
+            {
+              "depto": "Densitometría",
+              "n": 10
+            }
+          ]
+        },
+        {
+          "usuario": "Gonzalez Medina Nestor Alan",
+          "total": 72,
+          "incump": 13,
+          "pct_cumpl": 81.9,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 25
+            },
+            {
+              "depto": "Radiología",
+              "n": 23
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 11
+            }
+          ]
+        },
+        {
+          "usuario": "Ceballos Romero Casandra",
+          "total": 58,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 58
+            }
+          ]
+        },
+        {
+          "usuario": "Valdez Aguilar Alberto de Jesús",
+          "total": 51,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 51
+            }
+          ]
+        },
+        {
+          "usuario": "Tabares Martínez Hugo",
+          "total": 36,
+          "incump": 3,
+          "pct_cumpl": 91.7,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 10
+            },
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 10
+            },
+            {
+              "depto": "Radiología",
+              "n": 8
+            }
+          ]
+        },
+        {
+          "usuario": "Martinez Andrade Sandra",
+          "total": 28,
+          "incump": 3,
+          "pct_cumpl": 89.3,
+          "top_deptos": [
+            {
+              "depto": "Mamografía",
+              "n": 8
+            },
+            {
+              "depto": "Medicina Nuclear",
+              "n": 7
+            },
+            {
+              "depto": "Radiología",
+              "n": 4
+            }
+          ]
+        },
+        {
+          "usuario": "Chavez Jimenez America",
+          "total": 27,
+          "incump": 2,
+          "pct_cumpl": 92.6,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 14
+            },
+            {
+              "depto": "Mamografía",
+              "n": 8
+            },
+            {
+              "depto": "Densitometría",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Angel Guzman Yadyra Jannet",
+          "total": 23,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 15
+            },
+            {
+              "depto": "Densitometría",
+              "n": 4
+            },
+            {
+              "depto": "Mamografía",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Anaya Constante Monica",
+          "total": 22,
+          "incump": 1,
+          "pct_cumpl": 95.5,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 7
+            },
+            {
+              "depto": "Radiología",
+              "n": 5
+            },
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 5
+            }
+          ]
+        },
+        {
+          "usuario": "Gallegos Espinoza Mayra",
+          "total": 17,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 17
+            }
+          ]
+        },
+        {
+          "usuario": "Garcia Hernandez Abimael",
+          "total": 15,
+          "incump": 1,
+          "pct_cumpl": 93.3,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 3
+            },
+            {
+              "depto": "Servicios Especiales",
+              "n": 3
+            },
+            {
+              "depto": "Densitometría",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Contreras Sánchez Janette",
+          "total": 15,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 13
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Ponce Sanchez Brayaan Yahir",
+          "total": 10,
+          "incump": 1,
+          "pct_cumpl": 90.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 10
+            }
+          ]
+        },
+        {
+          "usuario": "Carrillo Vazquez Celin",
+          "total": 8,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Radiología",
+              "n": 4
+            },
+            {
+              "depto": "Densitometría",
+              "n": 1
+            },
+            {
+              "depto": "Ecosonografía",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Garcia Godinez Laura Matilde",
+          "total": 5,
+          "incump": 1,
+          "pct_cumpl": 80.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 3
+            },
+            {
+              "depto": "Radiología",
+              "n": 1
+            },
+            {
+              "depto": "Tomografía Axial Computada",
+              "n": 1
+            }
+          ]
+        },
+        {
+          "usuario": "Estrada Valle Gloria Itzel",
+          "total": 2,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Resonancia Magnética",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Ochoa Roman Ana Lidia",
+          "total": 2,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Servicios Especiales",
+              "n": 2
+            }
+          ]
+        },
+        {
+          "usuario": "Contreras Saldaña Oscar",
+          "total": 1,
+          "incump": 0,
+          "pct_cumpl": 100.0,
+          "top_deptos": [
+            {
+              "depto": "Ecosonografía",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "dist_af": [
+        {
+          "hora": 0,
+          "n": 37
+        },
+        {
+          "hora": 1,
+          "n": 8
+        },
+        {
+          "hora": 2,
+          "n": 4
+        },
+        {
+          "hora": 3,
+          "n": 0
+        },
+        {
+          "hora": 4,
+          "n": 1
+        },
+        {
+          "hora": 5,
+          "n": 0
+        },
+        {
+          "hora": 6,
+          "n": 0
+        },
+        {
+          "hora": 7,
+          "n": 0
+        },
+        {
+          "hora": 8,
+          "n": 0
+        },
+        {
+          "hora": 9,
+          "n": 0
+        },
+        {
+          "hora": 10,
+          "n": 0
+        },
+        {
+          "hora": 11,
+          "n": 0
+        },
+        {
+          "hora": 12,
+          "n": 0
+        },
+        {
+          "hora": 13,
+          "n": 0
+        },
+        {
+          "hora": 14,
+          "n": 0
+        },
+        {
+          "hora": 15,
+          "n": 2
+        },
+        {
+          "hora": 16,
+          "n": 1
+        },
+        {
+          "hora": 17,
+          "n": 0
+        },
+        {
+          "hora": 18,
+          "n": 0
+        },
+        {
+          "hora": 19,
+          "n": 0
+        },
+        {
+          "hora": 20,
+          "n": 0
+        },
+        {
+          "hora": 21,
+          "n": 0
+        },
+        {
+          "hora": 22,
+          "n": 0
+        },
+        {
+          "hora": 23,
+          "n": 0
+        }
+      ],
+      "calor_hora": {
+        "Densitometría": {
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 1,
+          "11": 1,
+          "12": 0,
+          "13": 0,
+          "14": 1,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Mamografía": {
+          "7": 0,
+          "8": 2,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Radiología": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 4,
+          "11": 3,
+          "12": 3,
+          "13": 6,
+          "14": 4,
+          "15": 3,
+          "16": 1,
+          "17": 1,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Resonancia Magnética": {
+          "7": 1,
+          "8": 0,
+          "9": 2,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 2,
+          "14": 2,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Servicios Especiales": {
+          "7": 0,
+          "8": 1,
+          "9": 1,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Tomografía Axial Computada": {
+          "7": 0,
+          "8": 1,
+          "9": 3,
+          "10": 4,
+          "11": 2,
+          "12": 0,
+          "13": 3,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        }
+      },
+      "calor_hora_total": {
+        "7": 1,
+        "8": 5,
+        "9": 6,
+        "10": 9,
+        "11": 6,
+        "12": 3,
+        "13": 11,
+        "14": 7,
+        "15": 3,
+        "16": 1,
+        "17": 1,
+        "18": 0,
+        "19": 0,
+        "20": 0,
+        "21": 0
+      },
+      "calor_hora_deptos": [
+        "Densitometría",
+        "Mamografía",
+        "Radiología",
+        "Resonancia Magnética",
+        "Servicios Especiales",
+        "Tomografía Axial Computada"
+      ],
+      "calor_horas": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "calor_entrega": {
+        "Densitometría": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "15": 0,
+          "16": 1,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Mamografía": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 1,
+          "11": 1,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Radiología": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 1,
+          "12": 2,
+          "13": 1,
+          "14": 5,
+          "15": 1,
+          "16": 2,
+          "17": 9,
+          "18": 3,
+          "19": 1,
+          "20": 0,
+          "21": 0
+        },
+        "Resonancia Magnética": {
+          "7": 0,
+          "8": 1,
+          "9": 0,
+          "10": 2,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 1,
+          "16": 0,
+          "17": 1,
+          "18": 1,
+          "19": 1,
+          "20": 0,
+          "21": 0
+        },
+        "Servicios Especiales": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 1,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 1,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "Tomografía Axial Computada": {
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 1,
+          "12": 0,
+          "13": 4,
+          "14": 3,
+          "15": 2,
+          "16": 0,
+          "17": 2,
+          "18": 1,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        }
+      },
+      "calor_entrega_total": {
+        "7": 0,
+        "8": 1,
+        "9": 0,
+        "10": 3,
+        "11": 4,
+        "12": 3,
+        "13": 6,
+        "14": 9,
+        "15": 5,
+        "16": 3,
+        "17": 12,
+        "18": 5,
+        "19": 2,
+        "20": 0,
+        "21": 0
+      },
+      "incump_dow": [
+        {
+          "dia": "Lunes",
+          "total": 170,
+          "incump": 5,
+          "pct_cumpl": 97.1
+        },
+        {
+          "dia": "Martes",
+          "total": 178,
+          "incump": 9,
+          "pct_cumpl": 94.9
+        },
+        {
+          "dia": "Miércoles",
+          "total": 185,
+          "incump": 8,
+          "pct_cumpl": 95.7
+        },
+        {
+          "dia": "Jueves",
+          "total": 200,
+          "incump": 14,
+          "pct_cumpl": 93.0
+        },
+        {
+          "dia": "Viernes",
+          "total": 258,
+          "incump": 9,
+          "pct_cumpl": 96.5
+        },
+        {
+          "dia": "Sábado",
+          "total": 220,
+          "incump": 6,
+          "pct_cumpl": 97.3
+        }
+      ],
+      "dist_retraso": [
+        {
+          "horas": 0,
+          "n": 37
+        },
+        {
+          "horas": 1,
+          "n": 8
+        },
+        {
+          "horas": 2,
+          "n": 4
+        },
+        {
+          "horas": 4,
+          "n": 1
+        },
+        {
+          "horas": 15,
+          "n": 2
+        },
+        {
+          "horas": 16,
+          "n": 1
+        }
+      ],
+      "retraso_prom": 1.6,
+      "total_incump": 53
     }
   },
   "interpretaciones": {
     "exa": {
       "acumulado": {
-        "Anaya Constante, Monica Margarita": 123,
-        "Enriquez Velazquez, Manuel Ivan": 80,
-        "Garcia Godinez, Laura Matilde": 117,
-        "Garcia Hernandez, Abimael": 25,
-        "Gonzalez Medina, Nestor Alan": 99,
-        "Martinez Andrade, Sandra Estefania": 106,
-        "Tabares Martinez, Hugo": 205,
-        "Gonzalez Perez, Humberto Salvador": 1
+        "Anaya Constante, Monica Margarita": 231,
+        "Enriquez Velazquez, Manuel Ivan": 156,
+        "Garcia Godinez, Laura Matilde": 226,
+        "Garcia Hernandez, Abimael": 38,
+        "Gonzalez Medina, Nestor Alan": 184,
+        "Gonzalez Perez, Humberto Salvador": 3,
+        "Martinez Andrade, Sandra Estefania": 179,
+        "Tabares Martinez, Hugo": 313,
+        "Cortes Vazquez, Graciela Fernanda": 5
       },
       "por_semana": {
+        "27": {
+          "Anaya Constante, Monica Margarita": 34,
+          "Enriquez Velazquez, Manuel Ivan": 27,
+          "Garcia Godinez, Laura Matilde": 45,
+          "Garcia Hernandez, Abimael": 8,
+          "Gonzalez Medina, Nestor Alan": 27,
+          "Gonzalez Perez, Humberto Salvador": 2,
+          "Martinez Andrade, Sandra Estefania": 27,
+          "Tabares Martinez, Hugo": 26
+        },
         "25": {
           "Anaya Constante, Monica Margarita": 46,
           "Enriquez Velazquez, Manuel Ivan": 23,
@@ -13538,6 +18119,16 @@ window.DASHBOARD_DATA = {
           "Gonzalez Medina, Nestor Alan": 33,
           "Martinez Andrade, Sandra Estefania": 33,
           "Tabares Martinez, Hugo": 70
+        },
+        "28": {
+          "Anaya Constante, Monica Margarita": 23,
+          "Cortes Vazquez, Graciela Fernanda": 1,
+          "Enriquez Velazquez, Manuel Ivan": 22,
+          "Garcia Godinez, Laura Matilde": 27,
+          "Garcia Hernandez, Abimael": 3,
+          "Gonzalez Medina, Nestor Alan": 31,
+          "Martinez Andrade, Sandra Estefania": 24,
+          "Tabares Martinez, Hugo": 34
         },
         "23": {
           "Anaya Constante, Monica Margarita": 8,
@@ -13556,52 +18147,143 @@ window.DASHBOARD_DATA = {
           "Gonzalez Medina, Nestor Alan": 26,
           "Martinez Andrade, Sandra Estefania": 30,
           "Tabares Martinez, Hugo": 59
+        },
+        "26": {
+          "Anaya Constante, Monica Margarita": 51,
+          "Cortes Vazquez, Graciela Fernanda": 4,
+          "Enriquez Velazquez, Manuel Ivan": 27,
+          "Garcia Godinez, Laura Matilde": 37,
+          "Garcia Hernandez, Abimael": 2,
+          "Gonzalez Medina, Nestor Alan": 27,
+          "Martinez Andrade, Sandra Estefania": 22,
+          "Tabares Martinez, Hugo": 48
         }
       }
     },
     "sio": {
       "acumulado": {
-        "abimaelgh": 37,
+        "abimaelgh": 56,
+        "albertova": 288,
+        "anaor": 139,
+        "anasg": 181,
+        "angelicaie": 58,
+        "angelicavr": 53,
+        "casandracr": 289,
+        "christopherml": 346,
+        "davidgf": 492,
+        "davidoo": 613,
+        "diegoda": 335,
+        "franciscopl": 342,
+        "gadielvp": 570,
+        "gracielacv": 660,
+        "hugotm": 416,
+        "humbertogp1": 434,
+        "ivantm": 166,
+        "josesa": 436,
+        "lauragg": 536,
+        "luissm": 318,
+        "mairatd": 156,
+        "manuelev": 59,
+        "mariaad": 238,
+        "mariaap1": 237,
+        "mayrage": 34,
+        "monicaac": 360,
+        "nestorgm": 135,
+        "noragm": 286,
+        "oswaldorm": 144,
+        "reneag": 487,
+        "samantamp": 224,
+        "sandrama": 342,
+        "belenfsump": 179,
+        "carolinalv": 1,
+        "claudiahm1": 7,
+        "claudiarg": 86,
+        "quintanaay": 5,
+        "mariavm": 21,
         "adrianapg1": 1,
-        "albertova": 134,
-        "anaor": 68,
-        "anasg": 93,
-        "angelicaie": 29,
-        "angelicavr": 27,
-        "belenfsump": 80,
-        "casandracr": 139,
         "cesarhm": 362,
-        "christopherml": 193,
-        "claudiahm1": 4,
-        "claudiarg": 47,
         "danielzh": 1,
-        "davidgf": 218,
-        "davidoo": 289,
-        "franciscopl": 147,
-        "gadielvp": 285,
-        "gracielacv": 326,
-        "hugotm": 282,
-        "humbertogp1": 204,
-        "josesa": 186,
-        "lauragg": 301,
-        "luissm": 227,
-        "manuelev": 29,
-        "mariaad": 130,
-        "mariaap1": 126,
-        "monicaac": 197,
-        "nestorgm": 59,
-        "noragm": 135,
-        "oswaldorm": 87,
-        "quintanaay": 1,
-        "reneag": 248,
-        "samantamp": 125,
-        "sandrama": 197,
-        "diegoda": 125,
-        "ivantm": 75,
-        "mairatd": 65,
-        "mayrage": 5
+        "karlamrucm": 1
       },
       "por_semana": {
+        "27": {
+          "abimaelgh": 1,
+          "albertova": 37,
+          "anaor": 12,
+          "anasg": 36,
+          "angelicaie": 4,
+          "angelicavr": 9,
+          "casandracr": 33,
+          "christopherml": 50,
+          "davidgf": 75,
+          "davidoo": 75,
+          "diegoda": 45,
+          "franciscopl": 39,
+          "gadielvp": 85,
+          "gracielacv": 95,
+          "hugotm": 21,
+          "humbertogp1": 38,
+          "ivantm": 21,
+          "josesa": 61,
+          "lauragg": 60,
+          "luissm": 14,
+          "mairatd": 19,
+          "manuelev": 12,
+          "mariaad": 4,
+          "mariaap1": 26,
+          "mayrage": 11,
+          "monicaac": 38,
+          "nestorgm": 13,
+          "noragm": 51,
+          "oswaldorm": 12,
+          "reneag": 86,
+          "samantamp": 19,
+          "sandrama": 26,
+          "belenfsump": 39,
+          "carolinalv": 1,
+          "claudiahm1": 2,
+          "claudiarg": 10,
+          "quintanaay": 1
+        },
+        "28": {
+          "abimaelgh": 10,
+          "albertova": 64,
+          "anaor": 26,
+          "anasg": 7,
+          "angelicaie": 12,
+          "angelicavr": 10,
+          "belenfsump": 22,
+          "casandracr": 61,
+          "christopherml": 46,
+          "claudiahm1": 1,
+          "claudiarg": 13,
+          "davidgf": 123,
+          "davidoo": 114,
+          "diegoda": 93,
+          "franciscopl": 74,
+          "gadielvp": 94,
+          "gracielacv": 106,
+          "hugotm": 40,
+          "humbertogp1": 63,
+          "ivantm": 29,
+          "josesa": 71,
+          "lauragg": 76,
+          "luissm": 13,
+          "mairatd": 49,
+          "manuelev": 12,
+          "mariaad": 45,
+          "mariaap1": 42,
+          "mariavm": 21,
+          "mayrage": 16,
+          "monicaac": 54,
+          "nestorgm": 21,
+          "noragm": 47,
+          "oswaldorm": 27,
+          "quintanaay": 3,
+          "reneag": 85,
+          "samantamp": 42,
+          "sandrama": 47
+        },
         "23": {
           "abimaelgh": 11,
           "adrianapg1": 1,
@@ -13712,6 +18394,43 @@ window.DASHBOARD_DATA = {
           "reneag": 92,
           "samantamp": 45,
           "sandrama": 59
+        },
+        "26": {
+          "abimaelgh": 8,
+          "albertova": 53,
+          "anaor": 33,
+          "anasg": 45,
+          "angelicaie": 13,
+          "angelicavr": 7,
+          "belenfsump": 38,
+          "casandracr": 56,
+          "christopherml": 57,
+          "claudiarg": 16,
+          "davidgf": 76,
+          "davidoo": 135,
+          "diegoda": 72,
+          "franciscopl": 82,
+          "gadielvp": 106,
+          "gracielacv": 133,
+          "hugotm": 73,
+          "humbertogp1": 129,
+          "ivantm": 41,
+          "josesa": 118,
+          "karlamrucm": 1,
+          "lauragg": 99,
+          "luissm": 64,
+          "mairatd": 23,
+          "manuelev": 6,
+          "mariaad": 59,
+          "mariaap1": 43,
+          "mayrage": 2,
+          "monicaac": 71,
+          "nestorgm": 42,
+          "noragm": 53,
+          "oswaldorm": 18,
+          "reneag": 68,
+          "samantamp": 38,
+          "sandrama": 72
         }
       }
     }
@@ -37325,6 +42044,48 @@ window.DASHBOARD_DATA = {
           {
             "tipo": "bad",
             "txt": "Cumplimiento 97.4% (<98%). Enfocar en Resonancia (12), Densitometría (8)."
+          }
+        ]
+      },
+      {
+        "semana": "26",
+        "af_ind": 96.6,
+        "chk_transc": null,
+        "chk_1dia": null,
+        "total_chk": null,
+        "estudios": 1348,
+        "acciones": [
+          {
+            "tipo": "bad",
+            "txt": "Cumplimiento 96.6% (<98%). Enfocar en Resonancia (14), Radiología (12)."
+          }
+        ]
+      },
+      {
+        "semana": "27",
+        "af_ind": 98.0,
+        "chk_transc": null,
+        "chk_1dia": null,
+        "total_chk": null,
+        "estudios": 1350,
+        "acciones": [
+          {
+            "tipo": "good",
+            "txt": "Semana en objetivo. Mantener el ritmo."
+          }
+        ]
+      },
+      {
+        "semana": "28",
+        "af_ind": 95.9,
+        "chk_transc": null,
+        "chk_1dia": null,
+        "total_chk": null,
+        "estudios": 1231,
+        "acciones": [
+          {
+            "tipo": "bad",
+            "txt": "Cumplimiento 95.9% (<98%). Enfocar en Radiología (25), Tomografía (13)."
           }
         ]
       }
