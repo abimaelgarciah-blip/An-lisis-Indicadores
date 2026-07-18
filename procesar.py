@@ -107,6 +107,26 @@ def semana_de_archivo(path: Path) -> int | None:
     return int(m.group(1)) if m else None
 
 
+MESES_ES = ["", "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
+            "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"]
+
+
+def mes_de_fecha(fecha) -> str | None:
+    """Clave de mes 'YYYY-MM' a partir de una fecha. None si no hay fecha."""
+    if not fecha:
+        return None
+    return f"{fecha.year:04d}-{fecha.month:02d}"
+
+
+def nombre_mes(clave: str) -> str:
+    """'2026-05' → 'Mayo 2026'."""
+    try:
+        anio, mes = clave.split("-")
+        return f"{MESES_ES[int(mes)]} {anio}"
+    except (ValueError, IndexError):
+        return clave
+
+
 def fmt_horas(val):
     """Formatea horas float a 'HH:MM' para visualización."""
     if val is None:
@@ -281,6 +301,15 @@ def leer_xls(filepath: Path, semana: int | None = None) -> list[dict]:
             fecha = dt.date()
             hora_alta = dt.hour
 
+        # Fecha/hora en que se recibió la entrega [F]; base del mapa de calor
+        # de estudios entregados tarde.
+        fecha_recibe = None
+        hora_recibe = None
+        if isinstance(fecha_recibe_raw, float) and fecha_recibe_raw:
+            dtr = xlrd.xldate_as_datetime(fecha_recibe_raw, wb.datemode)
+            fecha_recibe = dtr.date()
+            hora_recibe = dtr.hour
+
         # Tiempos de proceso adicionales (en horas si son float, else None)
         gc_raw = row[col["gc"]]
         gf_raw = row[col["gf"]]
@@ -300,6 +329,8 @@ def leer_xls(filepath: Path, semana: int | None = None) -> list[dict]:
             "usuario_recibe":  usuario_recibe,
             "fecha":           fecha,
             "hora_alta":       hora_alta,
+            "fecha_recibe":    fecha_recibe,
+            "hora_recibe":     hora_recibe,
             "semana":          semana,
             "archivo":         filepath.name,
         })
@@ -309,7 +340,11 @@ def leer_xls(filepath: Path, semana: int | None = None) -> list[dict]:
 # ── Cálculo de métricas ───────────────────────────────────────────────────────
 
 def es_incumplimiento(af):
-    """Incumplimiento real: -24 < af < 0."""
+    """Incumplimiento real: -24 < af < 0.
+
+    Los estudios con A-F de -24h o más (af <= -24) se excluyen del
+    incumplimiento: son anomalías del sistema, no retrasos reales.
+    """
     return af is not None and -24 < af < 0
 
 
@@ -761,19 +796,21 @@ def _analisis_web(rows):
         buckets[b] += 1
     dist_af = [{"hora": h, "n": buckets.get(h, 0)} for h in range(24)]
 
-    # ── Mapa de calor horario: hora (7-21) × departamento ────────────────────
+    # ── Mapa de calor horario: hora de Fecha Recibe Entregas [F] × depto ─────
+    # Expone a qué horas del día se recibieron/entregaron tarde los estudios.
     HORAS = list(range(7, 22))
-    deptos_incump = sorted({r["depto"] for r in incump_rows})
+    incump_con_hora = [r for r in incump_rows if r.get("hora_recibe") is not None]
+    deptos_incump = sorted({r["depto"] for r in incump_con_hora})
     calor_hora = {}
     for d in deptos_incump:
         calor_hora[d] = {}
         for h in HORAS:
             calor_hora[d][h] = sum(
-                1 for r in incump_rows
-                if r["depto"] == d and r.get("hora_alta") == h
+                1 for r in incump_con_hora
+                if r["depto"] == d and r.get("hora_recibe") == h
             )
     # Total por hora (todos los deptos)
-    total_hora = {h: sum(1 for r in incump_rows if r.get("hora_alta") == h)
+    total_hora = {h: sum(1 for r in incump_con_hora if r.get("hora_recibe") == h)
                   for h in HORAS}
 
     return {
@@ -833,17 +870,39 @@ def exportar_web(tabla_acum, tabla_por_semana, todas_las_filas,
         sub = [r for r in todas_las_filas if r.get("semana") == sem]
         analisis_sem[str(sem)] = _analisis_por_unidad(sub)
 
+    # ── Agrupación por mes (cada fila se asigna a su mes calendario) ─────────
+    meses_presentes = sorted({mes_de_fecha(r["fecha"])
+                              for r in todas_las_filas if r["fecha"]})
+    tabla_por_mes = {}
+    analisis_mes  = {}
+    rangos_mes    = {}
+    nombres_mes   = {}
+    for mes in meses_presentes:
+        sub = [r for r in todas_las_filas if mes_de_fecha(r["fecha"]) == mes]
+        tabla_por_mes[mes] = generar_tabla(sub)
+        analisis_mes[mes]  = _analisis_por_unidad(sub)
+        nombres_mes[mes]   = nombre_mes(mes)
+        fechas_mes = [r["fecha"] for r in sub if r["fecha"]]
+        if fechas_mes:
+            rangos_mes[mes] = {"inicio": min(fechas_mes).isoformat(),
+                               "fin": max(fechas_mes).isoformat()}
+
     data = {
         "generado":        datetime.datetime.now().isoformat(),
         "rango":           {"inicio": fecha_min.isoformat(), "fin": fecha_max.isoformat()},
         "semanas":         sorted(str(s) for s in semanas_presentes),
+        "meses":           meses_presentes,
         "rangos":          rangos,
+        "rangos_mes":      rangos_mes,
+        "nombres_mes":     nombres_mes,
         "acumulado":       tabla_acum,
         "por_semana":      tabla_por_semana,
+        "por_mes":         tabla_por_mes,
         "sucursales":      SUCURSALES,
         "total_registros": len(todas_las_filas),
         "analisis":        analisis_acum,
         "analisis_sem":    analisis_sem,
+        "analisis_mes":    analisis_mes,
         "interpretaciones": leer_todas_interpretaciones(),
     }
 
