@@ -62,23 +62,26 @@ select:focus{outline:none;border-color:var(--claude);
        margin-left:5px;vertical-align:middle;}
 
 /* ── Layout ── */
-.wrap{max-width:1440px;margin:0 auto;padding:28px 32px;}
-.seccion{margin-bottom:34px;}
-.sec-titulo{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--texto);
-            margin-bottom:18px;padding-bottom:10px;
+.wrap{max-width:1440px;margin:0 auto;padding:18px 32px;}
+.seccion{margin-bottom:22px;}
+.sec-titulo{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--texto);
+            margin-bottom:12px;padding-bottom:8px;
             border-bottom:1px solid var(--borde);display:flex;align-items:center;gap:9px;}
-.sec-titulo span{font-size:19px;}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
-.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.sec-titulo span{font-size:18px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
 @media(max-width:1100px){.grid3{grid-template-columns:1fr 1fr;}}
 @media(max-width:800px){.grid2,.grid3,.grid4{grid-template-columns:1fr;}}
 
 /* ── Cards ── */
 .card{background:var(--card);border:1px solid var(--borde);border-radius:14px;
-      padding:20px;box-shadow:0 1px 2px rgba(31,30,29,.04);}
+      padding:15px 16px;box-shadow:0 1px 2px rgba(31,30,29,.04);}
 .card h3{font-size:12px;font-weight:700;color:var(--texto2);
-         margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px;}
+         margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px;}
+
+/* ── Contenedor de gráficas (altura fija → layout compacto) ── */
+.cbox{position:relative;width:100%;}
 
 /* ── KPI cards ── */
 .kpi{border-radius:12px;padding:16px 18px;background:var(--ivory);
@@ -180,12 +183,12 @@ footer{text-align:center;padding:22px;color:var(--texto3);font-size:11px;}
   <div class="seccion">
     <div class="sec-titulo"><span>📈</span> Indicador e Incumplimiento</div>
 
-    <div class="grid2" style="margin-bottom:20px;">
+    <div class="grid2" style="margin-bottom:14px;">
 
       <!-- Anillo indicador -->
       <div class="card" style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;">
         <div style="flex:0 0 180px;">
-          <canvas id="chartAnillo" height="180" width="180"></canvas>
+          <div class="cbox" style="height:150px;"><canvas id="chartAnillo"></canvas></div>
         </div>
         <div style="flex:1;min-width:160px;">
           <div class="klabel" style="margin-bottom:12px;">Indicador general</div>
@@ -204,7 +207,7 @@ footer{text-align:center;padding:22px;color:var(--texto3);font-size:11px;}
       <!-- Distribución de retraso (A-F) -->
       <div class="card">
         <h3>Incumplimiento — Tiempos de entrega del estudio (A-F)</h3>
-        <canvas id="chartDistAF" height="170"></canvas>
+        <div class="cbox" style="height:135px;"><canvas id="chartDistAF"></canvas></div>
         <p style="font-size:11px;color:#9B978D;margin-top:8px;">
           Solo registros con −24h &lt; A-F &lt; 0. Los estudios con A-F ≤ −24h se excluyen del incumplimiento (anomalía de sistema).
         </p>
@@ -212,22 +215,22 @@ footer{text-align:center;padding:22px;color:var(--texto3);font-size:11px;}
     </div>
 
     <!-- Tendencia del Indicador General (semana / mes) -->
-    <div class="card" style="margin-bottom:20px;">
+    <div class="card" style="margin-bottom:14px;">
       <h3 id="tituloTendencia">Indicador General por Semana</h3>
-      <canvas id="chartTendencia" height="150"></canvas>
+      <div class="cbox" style="height:140px;"><canvas id="chartTendencia"></canvas></div>
     </div>
 
-    <div class="grid2" style="margin-bottom:20px;">
+    <div class="grid2" style="margin-bottom:14px;">
       <!-- Departamentos con más entregas tarde -->
       <div class="card">
         <h3>Departamentos con más Entregas Tarde</h3>
-        <canvas id="chartIncDepto" height="210"></canvas>
+        <div class="cbox" style="height:175px;"><canvas id="chartIncDepto"></canvas></div>
       </div>
 
       <!-- Top estudios con incumplimiento -->
       <div class="card">
         <h3>Estudios con más Incumplimientos</h3>
-        <canvas id="chartTopEstudios" height="210"></canvas>
+        <div class="cbox" style="height:175px;"><canvas id="chartTopEstudios"></canvas></div>
       </div>
     </div>
 
@@ -248,24 +251,24 @@ footer{text-align:center;padding:22px;color:var(--texto3);font-size:11px;}
   <div class="seccion">
     <div class="sec-titulo"><span>🔬</span> Estudios por Modalidad</div>
 
-    <div class="grid4" style="margin-bottom:20px;" id="kpis-estudios"></div>
+    <div class="grid4" style="margin-bottom:14px;" id="kpis-estudios"></div>
 
-    <div class="grid2" style="margin-bottom:20px;">
+    <div class="grid2" style="margin-bottom:14px;">
       <!-- Cantidad de estudios por departamento -->
       <div class="card">
         <h3>Cantidad de Estudios por Departamento (dentro de límite A-G)</h3>
-        <canvas id="chartEstDeptoBar" height="190"></canvas>
+        <div class="cbox" style="height:150px;"><canvas id="chartEstDeptoBar"></canvas></div>
       </div>
 
       <!-- Tiempos de proceso -->
       <div class="card">
         <h3>Tiempos de Proceso por Modalidad (horas promedio)</h3>
-        <canvas id="chartTiempos" height="190"></canvas>
+        <div class="cbox" style="height:150px;"><canvas id="chartTiempos"></canvas></div>
       </div>
     </div>
 
     <!-- Mapa de calor -->
-    <div class="card" style="margin-bottom:20px;">
+    <div class="card" style="margin-bottom:14px;">
       <h3>Mapa de Calor — % Indicador por Departamento × Sucursal</h3>
       <div class="calor-wrap" id="mapaCalor"></div>
     </div>
@@ -293,7 +296,7 @@ footer{text-align:center;padding:22px;color:var(--texto3);font-size:11px;}
       <!-- Gráfica de dona usuarios -->
       <div class="card">
         <h3>Distribución de Carga por Usuario</h3>
-        <canvas id="chartUsrDona" height="280"></canvas>
+        <div class="cbox" style="height:210px;"><canvas id="chartUsrDona"></canvas></div>
       </div>
     </div>
 
@@ -318,13 +321,13 @@ footer{text-align:center;padding:22px;color:var(--texto3);font-size:11px;}
       <div id="interp-tabs" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
     </div>
 
-    <div class="grid2" style="margin-bottom:20px;">
+    <div class="grid2" style="margin-bottom:14px;">
       <!-- EXA -->
       <div class="card">
         <h3 style="color:#5E8C6A;">🔬 EXA — Interpretaciones por Radiólogo</h3>
         <div id="exaBarras" style="margin-top:10px;"></div>
         <div style="margin-top:14px;border-top:1px solid var(--borde);padding-top:12px;">
-          <canvas id="chartExaDona" height="200"></canvas>
+          <div class="cbox" style="height:160px;"><canvas id="chartExaDona"></canvas></div>
         </div>
       </div>
 
@@ -333,7 +336,7 @@ footer{text-align:center;padding:22px;color:var(--texto3);font-size:11px;}
         <h3 style="color:#C15F3C;">📋 SIO — Interpretaciones por Transcriptor</h3>
         <div id="sioBarras" style="margin-top:10px;"></div>
         <div style="margin-top:14px;border-top:1px solid var(--borde);padding-top:12px;">
-          <canvas id="chartSioDona" height="200"></canvas>
+          <div class="cbox" style="height:160px;"><canvas id="chartSioDona"></canvas></div>
         </div>
       </div>
     </div>
@@ -919,6 +922,8 @@ if(!D){
     Chart.defaults.color = '#73706A';
     Chart.defaults.borderColor = '#EDEAE0';
     Chart.defaults.font.family = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+    // Las gráficas llenan su contenedor .cbox (altura fija) para un layout compacto
+    Chart.defaults.maintainAspectRatio = false;
   }
   initControles();
   render();
