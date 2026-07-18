@@ -144,8 +144,15 @@ footer{text-align:center;padding:20px;color:#aab;font-size:11px;}
 </header>
 
 <div class="controls">
+  <label>Vista:</label>
+  <select id="vista">
+    <option value="semana">Semana</option>
+    <option value="mes">Mes</option>
+  </select>
   <label>Periodo:</label>
   <select id="periodo"></select>
+  <label>Unidad:</label>
+  <select id="unidad"></select>
 </div>
 
 <div class="tabs" id="tabs"></div>
@@ -156,7 +163,7 @@ footer{text-align:center;padding:20px;color:#aab;font-size:11px;}
        SECCIÓN 1 · INDICADOR E INCUMPLIMIENTO
   ═══════════════════════════════════════════════════════ -->
   <div class="seccion">
-    <div class="sec-titulo"><span>📈</span> Indicador de Cumplimiento e Incumplimiento</div>
+    <div class="sec-titulo"><span>📈</span> Indicador e Incumplimiento</div>
 
     <div class="grid2" style="margin-bottom:20px;">
 
@@ -166,7 +173,7 @@ footer{text-align:center;padding:20px;color:#aab;font-size:11px;}
           <canvas id="chartAnillo" height="180" width="180"></canvas>
         </div>
         <div style="flex:1;min-width:160px;">
-          <div class="klabel" style="margin-bottom:12px;">Cumplimiento global</div>
+          <div class="klabel" style="margin-bottom:12px;">Indicador general</div>
           <div id="kpi-ind" class="kpi" style="margin-bottom:12px;border-left-width:6px;">
             <div class="kval" id="val-ind">–</div>
             <div class="ksub">Meta: ≥ 95%</div>
@@ -181,18 +188,24 @@ footer{text-align:center;padding:20px;color:#aab;font-size:11px;}
 
       <!-- Distribución de retraso (A-F) -->
       <div class="card">
-        <h3>Distribución de Retrasos — Horas de incumplimiento (A-F)</h3>
+        <h3>Incumplimiento — Tiempos de entrega del estudio (A-F)</h3>
         <canvas id="chartDistAF" height="170"></canvas>
         <p style="font-size:11px;color:#aab;margin-top:8px;">
-          Solo registros con −24h &lt; A-F &lt; 0. Los con A-F ≤ −24h se clasifican como cumplimiento (anomalía de sistema).
+          Solo registros con −24h &lt; A-F &lt; 0. Los estudios con A-F ≤ −24h se excluyen del incumplimiento (anomalía de sistema).
         </p>
       </div>
     </div>
 
+    <!-- Tendencia del Indicador General (semana / mes) -->
+    <div class="card" style="margin-bottom:20px;">
+      <h3 id="tituloTendencia">Indicador General por Semana</h3>
+      <canvas id="chartTendencia" height="150"></canvas>
+    </div>
+
     <div class="grid2" style="margin-bottom:20px;">
-      <!-- Incumplimiento por departamento -->
+      <!-- Departamentos con más entregas tarde -->
       <div class="card">
-        <h3>Incumplimiento por Departamento</h3>
+        <h3>Departamentos con más Entregas Tarde</h3>
         <canvas id="chartIncDepto" height="210"></canvas>
       </div>
 
@@ -205,10 +218,11 @@ footer{text-align:center;padding:20px;color:#aab;font-size:11px;}
 
     <!-- Mapa de calor horario -->
     <div class="card">
-      <h3>Mapa de Calor Horario — Incumplimientos por hora y departamento (07:00 – 21:00)</h3>
+      <h3>Mapa de Calor — Estudios entregados tarde por hora de Fecha Recibe Entregas (07:00 – 21:00)</h3>
       <div style="overflow-x:auto;margin-top:8px;" id="mapaCalorHora"></div>
       <p style="font-size:11px;color:#aab;margin-top:10px;">
-        Celda vacía (–) = sin incumplimientos en ese horario. Color más intenso = mayor concentración de retrasos.
+        Hora de la <strong>Fecha Recibe Entregas [F]</strong> de cada estudio con incumplimiento.
+        Celda vacía (–) = sin entregas tarde en ese horario. Color más intenso = mayor concentración de retrasos.
       </p>
     </div>
   </div>
@@ -237,7 +251,7 @@ footer{text-align:center;padding:20px;color:#aab;font-size:11px;}
 
     <!-- Mapa de calor -->
     <div class="card" style="margin-bottom:20px;">
-      <h3>Mapa de Calor — % Cumplimiento por Departamento × Sucursal</h3>
+      <h3>Mapa de Calor — % Indicador por Departamento × Sucursal</h3>
       <div class="calor-wrap" id="mapaCalor"></div>
     </div>
 
@@ -329,6 +343,7 @@ const D = window.DASHBOARD_DATA;
 const MOD = ["Cardiología","Densitometría","Ecosonografía","Mamografía","Radiología","RM","Tomografía"];
 const CHARTS = {};
 let UNIDAD = 'General';
+let VISTA  = 'semana';   // 'semana' | 'mes'
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
 function ci(v){ return v>=95?'verde':v>=90?'amari':'rojo'; }
@@ -353,13 +368,18 @@ function cCalor(v){
 // Análisis del periodo/unidad activo
 function analisisActivo(){
   const p = document.getElementById('periodo').value;
-  const base = p==='acumulado' ? D.analisis : (D.analisis_sem[p] || D.analisis);
+  let base;
+  if(p==='acumulado')      base = D.analisis;
+  else if(VISTA==='mes')   base = (D.analisis_mes && D.analisis_mes[p]) || D.analisis;
+  else                     base = (D.analisis_sem && D.analisis_sem[p]) || D.analisis;
   return base[UNIDAD] || base['General'];
 }
 
 function tablaActual(){
   const p = document.getElementById('periodo').value;
-  return p==='acumulado' ? D.acumulado : (D.por_semana[p]||[]);
+  if(p==='acumulado')    return D.acumulado;
+  if(VISTA==='mes')      return (D.por_mes && D.por_mes[p]) || [];
+  return (D.por_semana && D.por_semana[p]) || [];
 }
 
 function filaUnidad(){
@@ -368,11 +388,48 @@ function filaUnidad(){
 }
 
 // ── Init ─────────────────────────────────────────────────────────────────────
+function poblarPeriodo(){
+  const per   = document.getElementById('periodo');
+  const label = VISTA==='mes' ? 'Acumulado (todos los meses)'
+                              : 'Acumulado (todas las semanas)';
+  let opts = `<option value="acumulado">${label}</option>`;
+  if(VISTA==='mes'){
+    opts += (D.meses||[]).map(m=>{
+      const rg = D.rangos_mes?.[m];
+      const nom = D.nombres_mes?.[m] || m;
+      return `<option value="${m}">${nom}${rg?` (${rg.inicio} – ${rg.fin})`:''}</option>`;
+    }).join('');
+  } else {
+    opts += (D.semanas||[]).map(s=>
+      `<option value="${s}">Semana ${s} (${D.rangos[s]?.inicio||''} – ${D.rangos[s]?.fin||''})</option>`
+    ).join('');
+  }
+  per.innerHTML = opts;
+  per.value = 'acumulado';
+}
+
+function poblarUnidad(){
+  const uni = document.getElementById('unidad');
+  uni.innerHTML = D.acumulado.map(r=>{
+    const nom = r.Unidad==='General'
+      ? 'General (todas las unidades)'
+      : (D.sucursales[r.Unidad]||r.Unidad);
+    return `<option value="${r.Unidad}">${nom}</option>`;
+  }).join('');
+  uni.value = UNIDAD;
+}
+
 function initControles(){
-  const per = document.getElementById('periodo');
-  per.innerHTML = '<option value="acumulado">Acumulado (todas las semanas)</option>' +
-    D.semanas.map(s=>`<option value="${s}">Semana ${s} (${D.rangos[s]?.inicio||''} – ${D.rangos[s]?.fin||''})</option>`).join('');
-  per.onchange = render;
+  poblarPeriodo();
+  poblarUnidad();
+
+  document.getElementById('vista').onchange = e=>{
+    VISTA = e.target.value; poblarPeriodo(); render();
+  };
+  document.getElementById('periodo').onchange = render;
+  document.getElementById('unidad').onchange = e=>{
+    UNIDAD = e.target.value; render();
+  };
 
   const r = D.rango;
   document.getElementById('subtitulo').textContent =
@@ -394,7 +451,7 @@ function renderTabs(){
     return `<button class="tab${r.Unidad===UNIDAD?' activa':''}" data-u="${r.Unidad}">${nom}${p}</button>`;
   }).join('');
   document.querySelectorAll('.tab').forEach(b=>{
-    b.onclick=()=>{ UNIDAD=b.dataset.u; render(); };
+    b.onclick=()=>{ UNIDAD=b.dataset.u; document.getElementById('unidad').value=UNIDAD; render(); };
   });
 }
 
@@ -417,12 +474,41 @@ function renderIndicador(){
   // Anillo
   const cumpl = tot - inc;
   mk('chartAnillo',{type:'doughnut',
-    data:{labels:['Cumplimiento','Incumplimiento'],
+    data:{labels:['A tiempo','Incumplimiento'],
       datasets:[{data:[cumpl, inc],
         backgroundColor:['#52a53f','#c0392b'],
         borderWidth:0}]},
     options:{cutout:'72%',plugins:{legend:{display:false},
       tooltip:{callbacks:{label:c=>c.label+': '+c.raw.toLocaleString()}}}}});
+}
+
+// Tendencia del Indicador General por semana o por mes, para la unidad activa
+function renderTendencia(){
+  const esMes    = VISTA==='mes';
+  const periodos = esMes ? (D.meses||[]) : (D.semanas||[]);
+  const tablas   = esMes ? (D.por_mes||{}) : (D.por_semana||{});
+  const labels   = periodos.map(p=> esMes ? (D.nombres_mes?.[p]||p) : ('Sem '+p));
+  const data     = periodos.map(p=>{
+    const f = (tablas[p]||[]).find(r=>r.Unidad===UNIDAD);
+    return f && f.indicador!=null ? +Number(f.indicador).toFixed(2) : null;
+  });
+  const validos = data.filter(v=>v!=null);
+  const lo = validos.length ? Math.max(0, Math.floor(Math.min(...validos)/5)*5 - 5) : 80;
+
+  const nomU = UNIDAD==='General' ? 'General' : (D.sucursales[UNIDAD]||UNIDAD);
+  document.getElementById('tituloTendencia').textContent =
+    `Indicador General por ${esMes?'Mes':'Semana'} — ${nomU}`;
+
+  mk('chartTendencia',{type:'line',
+    data:{labels,datasets:[{label:'Indicador %',data,
+      borderColor:'#2e5fa3',backgroundColor:'#2e5fa320',
+      tension:.3,pointRadius:4,pointHoverRadius:6,
+      pointBackgroundColor:'#2e5fa3',borderWidth:2,fill:true,spanGaps:true}]},
+    options:{plugins:{legend:{display:false},
+      tooltip:{callbacks:{label:c=>c.parsed.y!=null?c.parsed.y+'%':'–'}}},
+      scales:{y:{min:lo,max:100,ticks:{callback:v=>v+'%',font:{size:11}},
+                 title:{display:true,text:'% Indicador',font:{size:11}}},
+              x:{ticks:{font:{size:11}}}}}});
 }
 
 function renderDistAF(){
@@ -450,7 +536,7 @@ function renderIncDepto(){
     data:{labels,
       datasets:[
         // order:1 → se renderiza encima de las barras (order más bajo = encima)
-        {label:'% Cumplimiento',data:items.map(x=>x.pct_cumpl),
+        {label:'% Indicador',data:items.map(x=>x.pct_cumpl),
          type:'line',order:1,
          borderColor:'#2e5fa3',backgroundColor:'#2e5fa340',
          yAxisID:'y2',tension:.3,pointRadius:5,pointHoverRadius:7,
@@ -642,7 +728,7 @@ function renderUsuarios(){
     options:{plugins:{legend:{position:'right',labels:{font:{size:11},boxWidth:12}}}}});
 
   // Tabla
-  let html = '<thead><tr><th>Usuario</th><th>Total</th><th>Incumpl.</th><th>% Cumpl.</th><th>Top departamentos</th></tr></thead><tbody>';
+  let html = '<thead><tr><th>Usuario</th><th>Total</th><th>Incumpl.</th><th>% Indicador</th><th>Top departamentos</th></tr></thead><tbody>';
   usrs.forEach((u,i)=>{
     const cls = ci(u.pct_cumpl);
     const deps = (u.top_deptos||[]).map(d=>`${d.depto.split(' ')[0]} (${d.n})`).join(', ');
@@ -762,9 +848,11 @@ function renderInterpSection(){
 function render(){
   const t = tablaActual();
   if(!t.find(r=>r.Unidad===UNIDAD)) UNIDAD='General';
+  document.getElementById('unidad').value = UNIDAD;
   renderTabs();
   // S1
   renderIndicador();
+  renderTendencia();
   renderDistAF();
   renderIncDepto();
   renderTopEstudios();
